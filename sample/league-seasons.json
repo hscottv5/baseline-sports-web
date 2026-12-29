@@ -1,0 +1,72 @@
+[
+ {
+  "season": "2021-22",
+  "team_games": 2460,
+  "injuries": 734,
+  "new_injuries": 589,
+  "recurrent_injuries": 145,
+  "recurrent_injury_percent": 19.8,
+  "games_lost_to_injury": 4831,
+  "games_lost_to_new_injuries": 3893,
+  "games_lost_to_recurrent_injuries": 938,
+  "injury_games_lost_per_team_game": 1.96,
+  "games_lost_per_new_injury": 6.6,
+  "games_lost_per_recurrent_injury": 6.5
+ },
+ {
+  "season": "2022-23",
+  "team_games": 2460,
+  "injuries": 845,
+  "new_injuries": 676,
+  "recurrent_injuries": 169,
+  "recurrent_injury_percent": 20.0,
+  "games_lost_to_injury": 5411,
+  "games_lost_to_new_injuries": 4363,
+  "games_lost_to_recurrent_injuries": 1048,
+  "injury_games_lost_per_team_game": 2.2,
+  "games_lost_per_new_injury": 6.5,
+  "games_lost_per_recurrent_injury": 6.2
+ },
+ {
+  "season": "2023-24",
+  "team_games": 2460,
+  "injuries": 898,
+  "new_injuries": 693,
+  "recurrent_injuries": 205,
+  "recurrent_injury_percent": 22.8,
+  "games_lost_to_injury": 5624,
+  "games_lost_to_new_injuries": 4388,
+  "games_lost_to_recurrent_injuries": 1236,
+  "injury_games_lost_per_team_game": 2.29,
+  "games_lost_per_new_injury": 6.3,
+  "games_lost_per_recurrent_injury": 6.0
+ },
+ {
+  "season": "2024-25",
+  "team_games": 2460,
+  "injuries": 847,
+  "new_injuries": 682,
+  "recurrent_injuries": 165,
+  "recurrent_injury_percent": 19.5,
+  "games_lost_to_injury": 5602,
+  "games_lost_to_new_injuries": 4531,
+  "games_lost_to_recurrent_injuries": 1071,
+  "injury_games_lost_per_team_game": 2.28,
+  "games_lost_per_new_injury": 6.6,
+  "games_lost_per_recurrent_injury": 6.5
+ },
+ {
+  "season": "2025-26",
+  "team_games": 2460,
+  "injuries": 830,
+  "new_injuries": 667,
+  "recurrent_injuries": 163,
+  "recurrent_injury_percent": 19.6,
+  "games_lost_to_injury": 5426,
+  "games_lost_to_new_injuries": 4357,
+  "games_lost_to_recurrent_injuries": 1069,
+  "injury_games_lost_per_team_game": 2.21,
+  "games_lost_per_new_injury": 6.5,
+  "games_lost_per_recurrent_injury": 6.6
+ }
+]

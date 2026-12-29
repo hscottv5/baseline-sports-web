@@ -1,0 +1,477 @@
+[
+ {
+  "season": "2021-22",
+  "weeks_later": 2,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 3,
+  "recurrent_injuries": 12
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 4,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 5,
+  "recurrent_injuries": 5
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 6,
+  "recurrent_injuries": 5
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 7,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 8,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 9,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 10,
+  "recurrent_injuries": 10
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 11,
+  "recurrent_injuries": 16
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 12,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 13,
+  "recurrent_injuries": 3
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 14,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 15,
+  "recurrent_injuries": 10
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 16,
+  "recurrent_injuries": 4
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 17,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 18,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 19,
+  "recurrent_injuries": 3
+ },
+ {
+  "season": "2021-22",
+  "weeks_later": 20,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 2,
+  "recurrent_injuries": 15
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 3,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 4,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 5,
+  "recurrent_injuries": 15
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 6,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 7,
+  "recurrent_injuries": 10
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 8,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 9,
+  "recurrent_injuries": 5
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 10,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 11,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 12,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 13,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 14,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 15,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 16,
+  "recurrent_injuries": 13
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 17,
+  "recurrent_injuries": 14
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 18,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 19,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2022-23",
+  "weeks_later": 20,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 2,
+  "recurrent_injuries": 14
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 3,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 4,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 5,
+  "recurrent_injuries": 12
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 6,
+  "recurrent_injuries": 12
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 7,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 8,
+  "recurrent_injuries": 10
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 9,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 10,
+  "recurrent_injuries": 12
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 11,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 12,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 13,
+  "recurrent_injuries": 12
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 14,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 15,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 16,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 17,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 18,
+  "recurrent_injuries": 10
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 19,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2023-24",
+  "weeks_later": 20,
+  "recurrent_injuries": 13
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 2,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 3,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 4,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 5,
+  "recurrent_injuries": 14
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 6,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 7,
+  "recurrent_injuries": 12
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 8,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 9,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 10,
+  "recurrent_injuries": 10
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 11,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 12,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 13,
+  "recurrent_injuries": 10
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 14,
+  "recurrent_injuries": 4
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 15,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 16,
+  "recurrent_injuries": 10
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 17,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 18,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 19,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2024-25",
+  "weeks_later": 20,
+  "recurrent_injuries": 4
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 2,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 3,
+  "recurrent_injuries": 12
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 4,
+  "recurrent_injuries": 5
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 5,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 6,
+  "recurrent_injuries": 5
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 7,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 8,
+  "recurrent_injuries": 9
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 9,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 10,
+  "recurrent_injuries": 11
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 11,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 12,
+  "recurrent_injuries": 14
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 13,
+  "recurrent_injuries": 7
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 14,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 15,
+  "recurrent_injuries": 8
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 16,
+  "recurrent_injuries": 5
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 17,
+  "recurrent_injuries": 15
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 18,
+  "recurrent_injuries": 6
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 19,
+  "recurrent_injuries": 16
+ },
+ {
+  "season": "2025-26",
+  "weeks_later": 20,
+  "recurrent_injuries": 3
+ }
+]
