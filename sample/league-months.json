@@ -1,0 +1,247 @@
+[
+ {
+  "season": "2021-22",
+  "month": "2021-10-01",
+  "team_games": 160,
+  "games_lost_to_injury": 235,
+  "injury_games_lost_per_team_game": 1.47
+ },
+ {
+  "season": "2021-22",
+  "month": "2021-11-01",
+  "team_games": 440,
+  "games_lost_to_injury": 836,
+  "injury_games_lost_per_team_game": 1.9
+ },
+ {
+  "season": "2021-22",
+  "month": "2021-12-01",
+  "team_games": 430,
+  "games_lost_to_injury": 905,
+  "injury_games_lost_per_team_game": 2.1
+ },
+ {
+  "season": "2021-22",
+  "month": "2022-01-01",
+  "team_games": 460,
+  "games_lost_to_injury": 1011,
+  "injury_games_lost_per_team_game": 2.2
+ },
+ {
+  "season": "2021-22",
+  "month": "2022-02-01",
+  "team_games": 340,
+  "games_lost_to_injury": 618,
+  "injury_games_lost_per_team_game": 1.82
+ },
+ {
+  "season": "2021-22",
+  "month": "2022-03-01",
+  "team_games": 470,
+  "games_lost_to_injury": 945,
+  "injury_games_lost_per_team_game": 2.01
+ },
+ {
+  "season": "2021-22",
+  "month": "2022-04-01",
+  "team_games": 160,
+  "games_lost_to_injury": 281,
+  "injury_games_lost_per_team_game": 1.76
+ },
+ {
+  "season": "2022-23",
+  "month": "2022-10-01",
+  "team_games": 160,
+  "games_lost_to_injury": 296,
+  "injury_games_lost_per_team_game": 1.85
+ },
+ {
+  "season": "2022-23",
+  "month": "2022-11-01",
+  "team_games": 440,
+  "games_lost_to_injury": 982,
+  "injury_games_lost_per_team_game": 2.23
+ },
+ {
+  "season": "2022-23",
+  "month": "2022-12-01",
+  "team_games": 430,
+  "games_lost_to_injury": 963,
+  "injury_games_lost_per_team_game": 2.24
+ },
+ {
+  "season": "2022-23",
+  "month": "2023-01-01",
+  "team_games": 460,
+  "games_lost_to_injury": 978,
+  "injury_games_lost_per_team_game": 2.13
+ },
+ {
+  "season": "2022-23",
+  "month": "2023-02-01",
+  "team_games": 340,
+  "games_lost_to_injury": 721,
+  "injury_games_lost_per_team_game": 2.12
+ },
+ {
+  "season": "2022-23",
+  "month": "2023-03-01",
+  "team_games": 470,
+  "games_lost_to_injury": 1055,
+  "injury_games_lost_per_team_game": 2.24
+ },
+ {
+  "season": "2022-23",
+  "month": "2023-04-01",
+  "team_games": 160,
+  "games_lost_to_injury": 416,
+  "injury_games_lost_per_team_game": 2.6
+ },
+ {
+  "season": "2023-24",
+  "month": "2023-10-01",
+  "team_games": 160,
+  "games_lost_to_injury": 380,
+  "injury_games_lost_per_team_game": 2.38
+ },
+ {
+  "season": "2023-24",
+  "month": "2023-11-01",
+  "team_games": 440,
+  "games_lost_to_injury": 1041,
+  "injury_games_lost_per_team_game": 2.37
+ },
+ {
+  "season": "2023-24",
+  "month": "2023-12-01",
+  "team_games": 430,
+  "games_lost_to_injury": 1025,
+  "injury_games_lost_per_team_game": 2.38
+ },
+ {
+  "season": "2023-24",
+  "month": "2024-01-01",
+  "team_games": 460,
+  "games_lost_to_injury": 1000,
+  "injury_games_lost_per_team_game": 2.17
+ },
+ {
+  "season": "2023-24",
+  "month": "2024-02-01",
+  "team_games": 340,
+  "games_lost_to_injury": 669,
+  "injury_games_lost_per_team_game": 1.97
+ },
+ {
+  "season": "2023-24",
+  "month": "2024-03-01",
+  "team_games": 470,
+  "games_lost_to_injury": 1129,
+  "injury_games_lost_per_team_game": 2.4
+ },
+ {
+  "season": "2023-24",
+  "month": "2024-04-01",
+  "team_games": 160,
+  "games_lost_to_injury": 380,
+  "injury_games_lost_per_team_game": 2.38
+ },
+ {
+  "season": "2024-25",
+  "month": "2024-10-01",
+  "team_games": 160,
+  "games_lost_to_injury": 326,
+  "injury_games_lost_per_team_game": 2.04
+ },
+ {
+  "season": "2024-25",
+  "month": "2024-11-01",
+  "team_games": 440,
+  "games_lost_to_injury": 1015,
+  "injury_games_lost_per_team_game": 2.31
+ },
+ {
+  "season": "2024-25",
+  "month": "2024-12-01",
+  "team_games": 430,
+  "games_lost_to_injury": 1126,
+  "injury_games_lost_per_team_game": 2.62
+ },
+ {
+  "season": "2024-25",
+  "month": "2025-01-01",
+  "team_games": 460,
+  "games_lost_to_injury": 1044,
+  "injury_games_lost_per_team_game": 2.27
+ },
+ {
+  "season": "2024-25",
+  "month": "2025-02-01",
+  "team_games": 340,
+  "games_lost_to_injury": 827,
+  "injury_games_lost_per_team_game": 2.43
+ },
+ {
+  "season": "2024-25",
+  "month": "2025-03-01",
+  "team_games": 470,
+  "games_lost_to_injury": 818,
+  "injury_games_lost_per_team_game": 1.74
+ },
+ {
+  "season": "2024-25",
+  "month": "2025-04-01",
+  "team_games": 160,
+  "games_lost_to_injury": 446,
+  "injury_games_lost_per_team_game": 2.79
+ },
+ {
+  "season": "2025-26",
+  "month": "2025-10-01",
+  "team_games": 160,
+  "games_lost_to_injury": 322,
+  "injury_games_lost_per_team_game": 2.01
+ },
+ {
+  "season": "2025-26",
+  "month": "2025-11-01",
+  "team_games": 440,
+  "games_lost_to_injury": 968,
+  "injury_games_lost_per_team_game": 2.2
+ },
+ {
+  "season": "2025-26",
+  "month": "2025-12-01",
+  "team_games": 430,
+  "games_lost_to_injury": 833,
+  "injury_games_lost_per_team_game": 1.94
+ },
+ {
+  "season": "2025-26",
+  "month": "2026-01-01",
+  "team_games": 460,
+  "games_lost_to_injury": 1203,
+  "injury_games_lost_per_team_game": 2.62
+ },
+ {
+  "season": "2025-26",
+  "month": "2026-02-01",
+  "team_games": 340,
+  "games_lost_to_injury": 695,
+  "injury_games_lost_per_team_game": 2.04
+ },
+ {
+  "season": "2025-26",
+  "month": "2026-03-01",
+  "team_games": 470,
+  "games_lost_to_injury": 1113,
+  "injury_games_lost_per_team_game": 2.37
+ },
+ {
+  "season": "2025-26",
+  "month": "2026-04-01",
+  "team_games": 160,
+  "games_lost_to_injury": 292,
+  "injury_games_lost_per_team_game": 1.82
+ }
+]

@@ -1,0 +1,767 @@
+[
+ {
+  "season": "2021-22",
+  "body_part": "Hip",
+  "injuries": 47,
+  "new_injuries": 37,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 343,
+  "games_lost_per_injury": 7.3
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Ankle",
+  "injuries": 53,
+  "new_injuries": 41,
+  "recurrent_injuries": 12,
+  "games_lost_to_injury": 338,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Knee",
+  "injuries": 41,
+  "new_injuries": 27,
+  "recurrent_injuries": 14,
+  "games_lost_to_injury": 331,
+  "games_lost_per_injury": 8.1
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Head",
+  "injuries": 51,
+  "new_injuries": 40,
+  "recurrent_injuries": 11,
+  "games_lost_to_injury": 327,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Other",
+  "injuries": 53,
+  "new_injuries": 42,
+  "recurrent_injuries": 11,
+  "games_lost_to_injury": 325,
+  "games_lost_per_injury": 6.1
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Achilles",
+  "injuries": 42,
+  "new_injuries": 34,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 300,
+  "games_lost_per_injury": 7.1
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Wrist",
+  "injuries": 46,
+  "new_injuries": 37,
+  "recurrent_injuries": 9,
+  "games_lost_to_injury": 293,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Groin",
+  "injuries": 46,
+  "new_injuries": 38,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 289,
+  "games_lost_per_injury": 6.3
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Calf",
+  "injuries": 37,
+  "new_injuries": 27,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 282,
+  "games_lost_per_injury": 7.6
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Toe",
+  "injuries": 42,
+  "new_injuries": 30,
+  "recurrent_injuries": 12,
+  "games_lost_to_injury": 282,
+  "games_lost_per_injury": 6.7
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Shoulder",
+  "injuries": 39,
+  "new_injuries": 31,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 279,
+  "games_lost_per_injury": 7.2
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Back",
+  "injuries": 42,
+  "new_injuries": 35,
+  "recurrent_injuries": 7,
+  "games_lost_to_injury": 266,
+  "games_lost_per_injury": 6.3
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Thigh",
+  "injuries": 43,
+  "new_injuries": 35,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 263,
+  "games_lost_per_injury": 6.1
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Foot",
+  "injuries": 40,
+  "new_injuries": 37,
+  "recurrent_injuries": 3,
+  "games_lost_to_injury": 247,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Neck",
+  "injuries": 34,
+  "new_injuries": 29,
+  "recurrent_injuries": 5,
+  "games_lost_to_injury": 242,
+  "games_lost_per_injury": 7.1
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Hand",
+  "injuries": 43,
+  "new_injuries": 36,
+  "recurrent_injuries": 7,
+  "games_lost_to_injury": 225,
+  "games_lost_per_injury": 5.2
+ },
+ {
+  "season": "2021-22",
+  "body_part": "Hamstring",
+  "injuries": 35,
+  "new_injuries": 33,
+  "recurrent_injuries": 2,
+  "games_lost_to_injury": 199,
+  "games_lost_per_injury": 5.7
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Ankle",
+  "injuries": 60,
+  "new_injuries": 49,
+  "recurrent_injuries": 11,
+  "games_lost_to_injury": 429,
+  "games_lost_per_injury": 7.2
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Groin",
+  "injuries": 58,
+  "new_injuries": 43,
+  "recurrent_injuries": 15,
+  "games_lost_to_injury": 407,
+  "games_lost_per_injury": 7.0
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Other",
+  "injuries": 55,
+  "new_injuries": 45,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 356,
+  "games_lost_per_injury": 6.5
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Foot",
+  "injuries": 55,
+  "new_injuries": 47,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 354,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Back",
+  "injuries": 58,
+  "new_injuries": 47,
+  "recurrent_injuries": 11,
+  "games_lost_to_injury": 348,
+  "games_lost_per_injury": 6.0
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Hamstring",
+  "injuries": 54,
+  "new_injuries": 44,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 346,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Thigh",
+  "injuries": 49,
+  "new_injuries": 45,
+  "recurrent_injuries": 4,
+  "games_lost_to_injury": 345,
+  "games_lost_per_injury": 7.0
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Hip",
+  "injuries": 50,
+  "new_injuries": 40,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 337,
+  "games_lost_per_injury": 6.7
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Neck",
+  "injuries": 51,
+  "new_injuries": 42,
+  "recurrent_injuries": 9,
+  "games_lost_to_injury": 318,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Achilles",
+  "injuries": 50,
+  "new_injuries": 41,
+  "recurrent_injuries": 9,
+  "games_lost_to_injury": 305,
+  "games_lost_per_injury": 6.1
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Calf",
+  "injuries": 49,
+  "new_injuries": 37,
+  "recurrent_injuries": 12,
+  "games_lost_to_injury": 287,
+  "games_lost_per_injury": 5.9
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Head",
+  "injuries": 43,
+  "new_injuries": 28,
+  "recurrent_injuries": 15,
+  "games_lost_to_injury": 284,
+  "games_lost_per_injury": 6.6
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Shoulder",
+  "injuries": 44,
+  "new_injuries": 38,
+  "recurrent_injuries": 6,
+  "games_lost_to_injury": 279,
+  "games_lost_per_injury": 6.3
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Wrist",
+  "injuries": 46,
+  "new_injuries": 40,
+  "recurrent_injuries": 6,
+  "games_lost_to_injury": 278,
+  "games_lost_per_injury": 6.0
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Hand",
+  "injuries": 43,
+  "new_injuries": 30,
+  "recurrent_injuries": 13,
+  "games_lost_to_injury": 277,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Knee",
+  "injuries": 39,
+  "new_injuries": 29,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 238,
+  "games_lost_per_injury": 6.1
+ },
+ {
+  "season": "2022-23",
+  "body_part": "Toe",
+  "injuries": 41,
+  "new_injuries": 31,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 223,
+  "games_lost_per_injury": 5.4
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Hamstring",
+  "injuries": 66,
+  "new_injuries": 48,
+  "recurrent_injuries": 18,
+  "games_lost_to_injury": 454,
+  "games_lost_per_injury": 6.9
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Other",
+  "injuries": 69,
+  "new_injuries": 54,
+  "recurrent_injuries": 15,
+  "games_lost_to_injury": 450,
+  "games_lost_per_injury": 6.5
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Head",
+  "injuries": 59,
+  "new_injuries": 47,
+  "recurrent_injuries": 12,
+  "games_lost_to_injury": 396,
+  "games_lost_per_injury": 6.7
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Ankle",
+  "injuries": 57,
+  "new_injuries": 45,
+  "recurrent_injuries": 12,
+  "games_lost_to_injury": 362,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Neck",
+  "injuries": 54,
+  "new_injuries": 41,
+  "recurrent_injuries": 13,
+  "games_lost_to_injury": 356,
+  "games_lost_per_injury": 6.6
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Toe",
+  "injuries": 53,
+  "new_injuries": 42,
+  "recurrent_injuries": 11,
+  "games_lost_to_injury": 343,
+  "games_lost_per_injury": 6.5
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Hip",
+  "injuries": 57,
+  "new_injuries": 49,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 340,
+  "games_lost_per_injury": 6.0
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Foot",
+  "injuries": 54,
+  "new_injuries": 40,
+  "recurrent_injuries": 14,
+  "games_lost_to_injury": 337,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Achilles",
+  "injuries": 52,
+  "new_injuries": 45,
+  "recurrent_injuries": 7,
+  "games_lost_to_injury": 322,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Calf",
+  "injuries": 54,
+  "new_injuries": 45,
+  "recurrent_injuries": 9,
+  "games_lost_to_injury": 314,
+  "games_lost_per_injury": 5.8
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Groin",
+  "injuries": 52,
+  "new_injuries": 42,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 305,
+  "games_lost_per_injury": 5.9
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Shoulder",
+  "injuries": 50,
+  "new_injuries": 30,
+  "recurrent_injuries": 20,
+  "games_lost_to_injury": 304,
+  "games_lost_per_injury": 6.1
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Hand",
+  "injuries": 51,
+  "new_injuries": 37,
+  "recurrent_injuries": 14,
+  "games_lost_to_injury": 301,
+  "games_lost_per_injury": 5.9
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Thigh",
+  "injuries": 47,
+  "new_injuries": 35,
+  "recurrent_injuries": 12,
+  "games_lost_to_injury": 286,
+  "games_lost_per_injury": 6.1
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Knee",
+  "injuries": 45,
+  "new_injuries": 35,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 278,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Back",
+  "injuries": 43,
+  "new_injuries": 35,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 260,
+  "games_lost_per_injury": 6.0
+ },
+ {
+  "season": "2023-24",
+  "body_part": "Wrist",
+  "injuries": 35,
+  "new_injuries": 23,
+  "recurrent_injuries": 12,
+  "games_lost_to_injury": 216,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Toe",
+  "injuries": 61,
+  "new_injuries": 44,
+  "recurrent_injuries": 17,
+  "games_lost_to_injury": 403,
+  "games_lost_per_injury": 6.6
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Knee",
+  "injuries": 58,
+  "new_injuries": 44,
+  "recurrent_injuries": 14,
+  "games_lost_to_injury": 401,
+  "games_lost_per_injury": 6.9
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Other",
+  "injuries": 56,
+  "new_injuries": 41,
+  "recurrent_injuries": 15,
+  "games_lost_to_injury": 378,
+  "games_lost_per_injury": 6.8
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Head",
+  "injuries": 55,
+  "new_injuries": 47,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 360,
+  "games_lost_per_injury": 6.5
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Hip",
+  "injuries": 50,
+  "new_injuries": 44,
+  "recurrent_injuries": 6,
+  "games_lost_to_injury": 358,
+  "games_lost_per_injury": 7.2
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Groin",
+  "injuries": 56,
+  "new_injuries": 43,
+  "recurrent_injuries": 13,
+  "games_lost_to_injury": 345,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Achilles",
+  "injuries": 54,
+  "new_injuries": 40,
+  "recurrent_injuries": 14,
+  "games_lost_to_injury": 341,
+  "games_lost_per_injury": 6.3
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Thigh",
+  "injuries": 48,
+  "new_injuries": 40,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 326,
+  "games_lost_per_injury": 6.8
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Hamstring",
+  "injuries": 54,
+  "new_injuries": 46,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 320,
+  "games_lost_per_injury": 5.9
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Wrist",
+  "injuries": 48,
+  "new_injuries": 44,
+  "recurrent_injuries": 4,
+  "games_lost_to_injury": 320,
+  "games_lost_per_injury": 6.7
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Back",
+  "injuries": 49,
+  "new_injuries": 39,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 316,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Foot",
+  "injuries": 45,
+  "new_injuries": 42,
+  "recurrent_injuries": 3,
+  "games_lost_to_injury": 313,
+  "games_lost_per_injury": 7.0
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Ankle",
+  "injuries": 46,
+  "new_injuries": 35,
+  "recurrent_injuries": 11,
+  "games_lost_to_injury": 301,
+  "games_lost_per_injury": 6.5
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Calf",
+  "injuries": 44,
+  "new_injuries": 35,
+  "recurrent_injuries": 9,
+  "games_lost_to_injury": 296,
+  "games_lost_per_injury": 6.7
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Hand",
+  "injuries": 43,
+  "new_injuries": 34,
+  "recurrent_injuries": 9,
+  "games_lost_to_injury": 295,
+  "games_lost_per_injury": 6.9
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Shoulder",
+  "injuries": 42,
+  "new_injuries": 31,
+  "recurrent_injuries": 11,
+  "games_lost_to_injury": 270,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2024-25",
+  "body_part": "Neck",
+  "injuries": 38,
+  "new_injuries": 33,
+  "recurrent_injuries": 5,
+  "games_lost_to_injury": 259,
+  "games_lost_per_injury": 6.8
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Back",
+  "injuries": 63,
+  "new_injuries": 52,
+  "recurrent_injuries": 11,
+  "games_lost_to_injury": 410,
+  "games_lost_per_injury": 6.5
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Toe",
+  "injuries": 57,
+  "new_injuries": 52,
+  "recurrent_injuries": 5,
+  "games_lost_to_injury": 369,
+  "games_lost_per_injury": 6.5
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Knee",
+  "injuries": 54,
+  "new_injuries": 41,
+  "recurrent_injuries": 13,
+  "games_lost_to_injury": 365,
+  "games_lost_per_injury": 6.8
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Head",
+  "injuries": 55,
+  "new_injuries": 47,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 358,
+  "games_lost_per_injury": 6.5
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Shoulder",
+  "injuries": 44,
+  "new_injuries": 37,
+  "recurrent_injuries": 7,
+  "games_lost_to_injury": 330,
+  "games_lost_per_injury": 7.5
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Foot",
+  "injuries": 46,
+  "new_injuries": 38,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 325,
+  "games_lost_per_injury": 7.1
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Hamstring",
+  "injuries": 52,
+  "new_injuries": 40,
+  "recurrent_injuries": 12,
+  "games_lost_to_injury": 325,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Neck",
+  "injuries": 49,
+  "new_injuries": 42,
+  "recurrent_injuries": 7,
+  "games_lost_to_injury": 324,
+  "games_lost_per_injury": 6.6
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Achilles",
+  "injuries": 51,
+  "new_injuries": 35,
+  "recurrent_injuries": 16,
+  "games_lost_to_injury": 321,
+  "games_lost_per_injury": 6.3
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Other",
+  "injuries": 49,
+  "new_injuries": 43,
+  "recurrent_injuries": 6,
+  "games_lost_to_injury": 305,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Hand",
+  "injuries": 43,
+  "new_injuries": 35,
+  "recurrent_injuries": 8,
+  "games_lost_to_injury": 303,
+  "games_lost_per_injury": 7.0
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Wrist",
+  "injuries": 47,
+  "new_injuries": 37,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 300,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Ankle",
+  "injuries": 48,
+  "new_injuries": 38,
+  "recurrent_injuries": 10,
+  "games_lost_to_injury": 296,
+  "games_lost_per_injury": 6.2
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Groin",
+  "injuries": 47,
+  "new_injuries": 33,
+  "recurrent_injuries": 14,
+  "games_lost_to_injury": 289,
+  "games_lost_per_injury": 6.1
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Hip",
+  "injuries": 41,
+  "new_injuries": 32,
+  "recurrent_injuries": 9,
+  "games_lost_to_injury": 280,
+  "games_lost_per_injury": 6.8
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Thigh",
+  "injuries": 43,
+  "new_injuries": 36,
+  "recurrent_injuries": 7,
+  "games_lost_to_injury": 274,
+  "games_lost_per_injury": 6.4
+ },
+ {
+  "season": "2025-26",
+  "body_part": "Calf",
+  "injuries": 41,
+  "new_injuries": 29,
+  "recurrent_injuries": 12,
+  "games_lost_to_injury": 252,
+  "games_lost_per_injury": 6.1
+ }
+]
