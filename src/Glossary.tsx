@@ -1,6 +1,6 @@
 // The glossary: a button at the top right of every page, and the panel that it slides in from the right.
 import { useRef } from "react";
-import { GLOSSARY, openGlossary, TERMS } from "./glossary";
+import { GLOSSARY, openGlossary, TERMS } from "./terms";
 
 export function Glossary() {
   const dialog = useRef<HTMLDialogElement>(null);

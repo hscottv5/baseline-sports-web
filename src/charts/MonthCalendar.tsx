@@ -3,7 +3,7 @@
 import { Fragment, type ReactNode, type Ref, useImperativeHandle, useRef, useState } from "react";
 import { ordinal, rankColour } from "../findings";
 import { ALL, oneDecimal, whole, type CalendarGame, type CalendarMonth } from "../numbers";
-import { openGlossary } from "../glossary";
+import { openGlossary } from "../terms";
 import { teamStrip } from "../teamColors";
 import { teamName } from "../teamNames";
 import { BarList } from "./BarList";
