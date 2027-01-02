@@ -1,0 +1,10502 @@
+[
+ {
+  "season": "2021-22",
+  "team": "ATL",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 5,
+  "losses": 0,
+  "form": "WWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "ATL",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 24,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWWLWLWWLWLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "ATL",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 27,
+  "wins": 6,
+  "losses": 8,
+  "form": "WLLWLLWWLWLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "ATL",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 62,
+  "wins": 4,
+  "losses": 11,
+  "form": "WLLLLWLLLLLWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "ATL",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 41,
+  "wins": 4,
+  "losses": 7,
+  "form": "LWLLWLLWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "ATL",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 47,
+  "wins": 10,
+  "losses": 6,
+  "form": "WWLLWLWWLLWWWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "ATL",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 17,
+  "wins": 3,
+  "losses": 3,
+  "form": "LLWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "BKN",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 5,
+  "wins": 4,
+  "losses": 1,
+  "form": "WLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "BKN",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 17,
+  "wins": 3,
+  "losses": 12,
+  "form": "WLLLLLLLLLLLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "BKN",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 27,
+  "wins": 4,
+  "losses": 10,
+  "form": "LLLLLLLWWLWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "BKN",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 49,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWLLLWWLLLWLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "BKN",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 23,
+  "wins": 5,
+  "losses": 6,
+  "form": "LWWLLLLWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "BKN",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 69,
+  "wins": 8,
+  "losses": 8,
+  "form": "LWWLLLLWWWWWLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "BKN",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 11,
+  "wins": 3,
+  "losses": 3,
+  "form": "LWWWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "BOS",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 20,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "BOS",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 27,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWWWLWLLWWLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "BOS",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 38,
+  "wins": 8,
+  "losses": 6,
+  "form": "WWWWLLWWLLLWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "BOS",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 54,
+  "wins": 10,
+  "losses": 5,
+  "form": "LLLWWWWLWWLWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "BOS",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 27,
+  "wins": 7,
+  "losses": 4,
+  "form": "LWWWWLLWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "BOS",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 15,
+  "wins": 10,
+  "losses": 6,
+  "form": "LWLWWLLWWWWWWWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "BOS",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 4,
+  "form": "WWLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHA",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 26,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHA",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 32,
+  "wins": 14,
+  "losses": 1,
+  "form": "WWWWWWWWWWWWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHA",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 17,
+  "wins": 10,
+  "losses": 4,
+  "form": "LWLWWWWLWWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHA",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 12,
+  "losses": 3,
+  "form": "LWWWWWWWWLLWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHA",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 23,
+  "wins": 9,
+  "losses": 2,
+  "form": "WLWWLWWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHA",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 39,
+  "wins": 11,
+  "losses": 5,
+  "form": "LWWWWLWWWLLWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHA",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 4,
+  "wins": 4,
+  "losses": 2,
+  "form": "LWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHI",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 9,
+  "wins": 1,
+  "losses": 4,
+  "form": "WLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHI",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 41,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLWLLWWLWLLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHI",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 50,
+  "wins": 7,
+  "losses": 7,
+  "form": "LLWLLWWLWWLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHI",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 15,
+  "wins": 4,
+  "losses": 11,
+  "form": "WLLWLWLLLLLLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHI",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 15,
+  "wins": 2,
+  "losses": 9,
+  "form": "LWLLLLLWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHI",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 2,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLLLLLLWLWWLLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHI",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 10,
+  "wins": 0,
+  "losses": 6,
+  "form": "LLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CLE",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 17,
+  "wins": 2,
+  "losses": 3,
+  "form": "WLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CLE",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 24,
+  "wins": 3,
+  "losses": 12,
+  "form": "LLLLWLLWWLLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CLE",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 29,
+  "wins": 2,
+  "losses": 12,
+  "form": "LLLWLLLLLWLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CLE",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWLLLLLWWLWLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "CLE",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 29,
+  "wins": 1,
+  "losses": 10,
+  "form": "LLLLLWLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CLE",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 19,
+  "wins": 9,
+  "losses": 7,
+  "form": "WWWWWLLWLLWWWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "CLE",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 6,
+  "wins": 3,
+  "losses": 3,
+  "form": "LLLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DAL",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DAL",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 31,
+  "wins": 8,
+  "losses": 7,
+  "form": "LWLLLWWWLLWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DAL",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 31,
+  "wins": 10,
+  "losses": 4,
+  "form": "WWWLWWWWLWLWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DAL",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 20,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWWLWLWLLLWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "DAL",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 53,
+  "wins": 4,
+  "losses": 7,
+  "form": "LWWWLLWLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "DAL",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 26,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWWWLWWWLLLWLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DAL",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 7,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DEN",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 11,
+  "wins": 2,
+  "losses": 3,
+  "form": "LLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "DEN",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWLLWLWLLWLLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "DEN",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 29,
+  "wins": 12,
+  "losses": 2,
+  "form": "WLWLWWWWWWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DEN",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 24,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLLWLLLLLLWWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DEN",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 26,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWWLWWWWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DEN",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 33,
+  "wins": 9,
+  "losses": 7,
+  "form": "WWWWWLLLLWLWLWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DEN",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 3,
+  "wins": 4,
+  "losses": 2,
+  "form": "LWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DET",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 2,
+  "wins": 4,
+  "losses": 1,
+  "form": "LWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DET",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 37,
+  "wins": 11,
+  "losses": 4,
+  "form": "WLWWLWLWWWWLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DET",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 15,
+  "wins": 8,
+  "losses": 6,
+  "form": "WLLLWWWLWWWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "DET",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 12,
+  "wins": 9,
+  "losses": 6,
+  "form": "WLWWWLLLWWWWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "DET",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 19,
+  "wins": 7,
+  "losses": 4,
+  "form": "WWLLLWWWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "DET",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 27,
+  "wins": 11,
+  "losses": 5,
+  "form": "WLWLWWWLWWWWLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "DET",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 13,
+  "wins": 4,
+  "losses": 2,
+  "form": "LWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "GSW",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 5,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "GSW",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 24,
+  "wins": 5,
+  "losses": 10,
+  "form": "WWLLLLLWLLLWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "GSW",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 29,
+  "wins": 5,
+  "losses": 9,
+  "form": "LWLWLLWLLLLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "GSW",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 21,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLWWLLLLWLLLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "GSW",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 42,
+  "wins": 6,
+  "losses": 5,
+  "form": "WWLWLWWWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "GSW",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 34,
+  "wins": 4,
+  "losses": 12,
+  "form": "LLLLWWLLWLLLWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "GSW",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 5,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "HOU",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 14,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "HOU",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 23,
+  "wins": 7,
+  "losses": 8,
+  "form": "LLWWWLLLLWLWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "HOU",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 19,
+  "wins": 7,
+  "losses": 7,
+  "form": "LWWWWLLWLLWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "HOU",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 32,
+  "wins": 9,
+  "losses": 6,
+  "form": "WLWWLWLWLWWLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "HOU",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 19,
+  "wins": 6,
+  "losses": 5,
+  "form": "LWWLWLLLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "HOU",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 41,
+  "wins": 8,
+  "losses": 8,
+  "form": "LLWWLLLWLWWLLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "HOU",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 4,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "IND",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 7,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "IND",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 36,
+  "wins": 2,
+  "losses": 13,
+  "form": "LWLLLLLLLLWLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "IND",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 21,
+  "wins": 4,
+  "losses": 10,
+  "form": "WLLLLWLLLLLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "IND",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 38,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLWWLWLLLLLWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "IND",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 28,
+  "wins": 3,
+  "losses": 8,
+  "form": "LLWLLWLLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "IND",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 31,
+  "wins": 9,
+  "losses": 7,
+  "form": "WLLWLLWWLWWLLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "IND",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 24,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAC",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 6,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAC",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 29,
+  "wins": 6,
+  "losses": 9,
+  "form": "WLWWWLWLLLLLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAC",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 23,
+  "wins": 3,
+  "losses": 11,
+  "form": "LWLLLLWLLWLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAC",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLWLLWLLWWLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAC",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 7,
+  "wins": 4,
+  "losses": 7,
+  "form": "WWLLWLLWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAC",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 64,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLWLLWLWLWLLLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAC",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 10,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAL",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 7,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAL",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 33,
+  "wins": 9,
+  "losses": 6,
+  "form": "WLLWWWWWLWLWWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAL",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 54,
+  "wins": 10,
+  "losses": 4,
+  "form": "LWWLLWWLWWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAL",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 10,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWLLWLWLWWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAL",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 11,
+  "wins": 9,
+  "losses": 2,
+  "form": "WLWWLWWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAL",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 17,
+  "wins": 10,
+  "losses": 6,
+  "form": "WLWWWLWLWWWWLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAL",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 27,
+  "wins": 3,
+  "losses": 3,
+  "form": "LWLWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MEM",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 9,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MEM",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 33,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWLWWWWWLLWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MEM",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 32,
+  "wins": 8,
+  "losses": 6,
+  "form": "LWLWLLWLWWLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MEM",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 55,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWWLLWLWLWWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MEM",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 34,
+  "wins": 6,
+  "losses": 5,
+  "form": "WLLLWWLWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MEM",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 34,
+  "wins": 11,
+  "losses": 5,
+  "form": "WLWWLWWWLLWWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MEM",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 4,
+  "wins": 2,
+  "losses": 4,
+  "form": "LLWWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIA",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 2,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIA",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 6,
+  "wins": 7,
+  "losses": 8,
+  "form": "LLWWLLLWWWLWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIA",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 11,
+  "wins": 6,
+  "losses": 8,
+  "form": "LLWWLWWLWLLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIA",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLWWWWLWLLLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIA",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 10,
+  "wins": 8,
+  "losses": 3,
+  "form": "LWWWLLWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIA",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 35,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLLLWLLLLWWLLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIA",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 23,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIL",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 6,
+  "wins": 4,
+  "losses": 1,
+  "form": "LWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIL",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 29,
+  "wins": 12,
+  "losses": 3,
+  "form": "LWWWWWLWWWWWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIL",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 21,
+  "wins": 10,
+  "losses": 4,
+  "form": "WLWWWWWWLWLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIL",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 36,
+  "wins": 13,
+  "losses": 2,
+  "form": "WWWWWWWWWWLWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIL",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 15,
+  "wins": 8,
+  "losses": 3,
+  "form": "WLWWWWWLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIL",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 60,
+  "wins": 12,
+  "losses": 4,
+  "form": "WLWLWWWWWWLWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIL",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 13,
+  "wins": 3,
+  "losses": 3,
+  "form": "WWLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIN",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIN",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 50,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLLLWWWLLWLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIN",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 42,
+  "wins": 5,
+  "losses": 9,
+  "form": "WLLWLLLLWWLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIN",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 19,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLWLWLLWWLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIN",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 5,
+  "wins": 5,
+  "losses": 6,
+  "form": "WLLWLWLWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIN",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 16,
+  "wins": 6,
+  "losses": 10,
+  "form": "LWWWLLWLLLLLLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIN",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 42,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "NOP",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 2,
+  "wins": 3,
+  "losses": 2,
+  "form": "WWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "NOP",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWLWWWLWLWLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "NOP",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 57,
+  "wins": 10,
+  "losses": 4,
+  "form": "WLLWLLWWWWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "NOP",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 29,
+  "wins": 11,
+  "losses": 4,
+  "form": "LWWWLWWWLWLWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "NOP",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 8,
+  "wins": 7,
+  "losses": 4,
+  "form": "WLLWWLWWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "NOP",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 5,
+  "wins": 13,
+  "losses": 3,
+  "form": "WWWWWLLWLWWWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "NOP",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "NYK",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 6,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "NYK",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 54,
+  "wins": 3,
+  "losses": 12,
+  "form": "LLWLLLLLLLWWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "NYK",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 12,
+  "wins": 4,
+  "losses": 10,
+  "form": "LLWLWLWLLLLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "NYK",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 12,
+  "wins": 7,
+  "losses": 8,
+  "form": "WWWLWLWLLLWLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "NYK",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 8,
+  "wins": 1,
+  "losses": 10,
+  "form": "LLLLLWLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "NYK",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 36,
+  "wins": 6,
+  "losses": 10,
+  "form": "WLLWWWWLLLLLLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "NYK",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 16,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "OKC",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "OKC",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 16,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLWLWLLLLLLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "OKC",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 30,
+  "wins": 7,
+  "losses": 7,
+  "form": "LLWLWWWLWWWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "OKC",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLWLLLLLLLWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "OKC",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 11,
+  "wins": 4,
+  "losses": 7,
+  "form": "LLLWWLLWWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "OKC",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 36,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLLLWLWLLLWWWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "OKC",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 3,
+  "wins": 2,
+  "losses": 4,
+  "form": "LLWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "ORL",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 3,
+  "form": "WWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "ORL",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 7,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWWWLLLWWWWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "ORL",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 47,
+  "wins": 8,
+  "losses": 6,
+  "form": "WWLWLWWLWLWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "ORL",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWLLWLWWWLWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "ORL",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 40,
+  "wins": 8,
+  "losses": 3,
+  "form": "WWWLWWLWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "ORL",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 24,
+  "wins": 9,
+  "losses": 7,
+  "form": "WWLWLWWLWWLWLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "ORL",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 1,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHI",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 2,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHI",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 6,
+  "losses": 9,
+  "form": "WWLWLWLWLLLLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHI",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 59,
+  "wins": 6,
+  "losses": 8,
+  "form": "LLWLLWLLWLWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHI",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 57,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWWWLLLLLWWLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHI",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 0,
+  "wins": 6,
+  "losses": 5,
+  "form": "LWLLWLWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHI",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 17,
+  "wins": 6,
+  "losses": 10,
+  "form": "LLLWWWWWLWLLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHI",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 2,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHX",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 21,
+  "wins": 2,
+  "losses": 3,
+  "form": "LLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHX",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLWLWLLWLLWLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHX",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 24,
+  "wins": 7,
+  "losses": 7,
+  "form": "WWLWLLWLWLWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHX",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 68,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWWLLLLWWLWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHX",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 35,
+  "wins": 2,
+  "losses": 9,
+  "form": "LLLLLLWWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHX",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 32,
+  "wins": 6,
+  "losses": 10,
+  "form": "WWLLLWLLLWWWLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHX",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 3,
+  "wins": 2,
+  "losses": 4,
+  "form": "LLWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "POR",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "POR",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 3,
+  "wins": 13,
+  "losses": 2,
+  "form": "WWLWWWWLWWWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "POR",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 28,
+  "wins": 9,
+  "losses": 5,
+  "form": "WWWLWWLLLWWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "POR",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 47,
+  "wins": 10,
+  "losses": 5,
+  "form": "WLWWLLWWWWWWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "POR",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 13,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWLWWWWWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "POR",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 14,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWWWWLLLWLLWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "POR",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 9,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAC",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 43,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAC",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 30,
+  "wins": 11,
+  "losses": 4,
+  "form": "LWWLWWWLWLWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAC",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 34,
+  "wins": 8,
+  "losses": 6,
+  "form": "LWLWLWLWLWWWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAC",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 19,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWLWLWLWLWWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAC",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 26,
+  "wins": 11,
+  "losses": 0,
+  "form": "WWWWWWWWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAC",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 42,
+  "wins": 12,
+  "losses": 4,
+  "form": "WWWLWWLWWLWLWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAC",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 7,
+  "wins": 4,
+  "losses": 2,
+  "form": "LWWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAS",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 3,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAS",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 11,
+  "wins": 10,
+  "losses": 5,
+  "form": "LLLWWWWWLWWLWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAS",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 66,
+  "wins": 11,
+  "losses": 3,
+  "form": "WWWWWLWWWLWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAS",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 21,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWWWWWLLWLWLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAS",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 6,
+  "wins": 7,
+  "losses": 4,
+  "form": "WWWLWWLLLWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAS",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 53,
+  "wins": 11,
+  "losses": 5,
+  "form": "LWLLWWWWWLWWWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAS",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 7,
+  "wins": 5,
+  "losses": 1,
+  "form": "WLWWWW"
+ },
+ {
+  "season": "2021-22",
+  "team": "TOR",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "TOR",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 55,
+  "wins": 3,
+  "losses": 12,
+  "form": "WLLLLLLLLLLWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "TOR",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 13,
+  "wins": 5,
+  "losses": 9,
+  "form": "LWWLWLLWLLLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "TOR",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWWWWWLWWLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "TOR",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 20,
+  "wins": 2,
+  "losses": 9,
+  "form": "LWLLLLLWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "TOR",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 28,
+  "wins": 3,
+  "losses": 13,
+  "form": "WLLLLLLLLLLLWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "TOR",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "UTA",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 2,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "UTA",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 35,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLWWLLLLLWLWWLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "UTA",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 15,
+  "wins": 7,
+  "losses": 7,
+  "form": "LWWLLWLWWLLWWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "UTA",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 1,
+  "losses": 14,
+  "form": "LLLLLLLLWLLLLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "UTA",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 13,
+  "wins": 4,
+  "losses": 7,
+  "form": "LWLWLLWLWLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "UTA",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 18,
+  "wins": 2,
+  "losses": 14,
+  "form": "LWLLLLLLLLLLLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "UTA",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 7,
+  "wins": 2,
+  "losses": 4,
+  "form": "LLWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "WAS",
+  "month": "2021-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "WAS",
+  "month": "2021-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 34,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLWLWWLLLWLWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "WAS",
+  "month": "2021-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 5,
+  "wins": 7,
+  "losses": 7,
+  "form": "LLLLWWLWWWWLWL"
+ },
+ {
+  "season": "2021-22",
+  "team": "WAS",
+  "month": "2022-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 55,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWWLLWLWLLLLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "WAS",
+  "month": "2022-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 11,
+  "wins": 4,
+  "losses": 7,
+  "form": "LWLLWLWLLLW"
+ },
+ {
+  "season": "2021-22",
+  "team": "WAS",
+  "month": "2022-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 31,
+  "wins": 5,
+  "losses": 11,
+  "form": "WLLLWWLLLWLLWLLL"
+ },
+ {
+  "season": "2021-22",
+  "team": "WAS",
+  "month": "2022-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 3,
+  "wins": 0,
+  "losses": 6,
+  "form": "LLLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "ATL",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "ATL",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 36,
+  "wins": 8,
+  "losses": 7,
+  "form": "WLLWWLWWWLLLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "ATL",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 31,
+  "wins": 9,
+  "losses": 5,
+  "form": "LWWLWLLWWWLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "ATL",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 31,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLLWWWLWLWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "ATL",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 3,
+  "wins": 1,
+  "losses": 10,
+  "form": "LLLLLLWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "ATL",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 1,
+  "wins": 7,
+  "losses": 9,
+  "form": "WLWLLLWWWLLWWLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "ATL",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 36,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "BKN",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "BKN",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 50,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLWWLWLLLLLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "BKN",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 44,
+  "wins": 5,
+  "losses": 9,
+  "form": "WLLWLLLLLWWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "BKN",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 51,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLWLWLWLWLLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "BKN",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 23,
+  "wins": 2,
+  "losses": 9,
+  "form": "LWLLLLLLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "BKN",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 65,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLWLLLWLWLWLLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "BKN",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 19,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWWLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "BOS",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 6,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "BOS",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 27,
+  "wins": 4,
+  "losses": 11,
+  "form": "LWWLLWLLLLLLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "BOS",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 25,
+  "wins": 4,
+  "losses": 10,
+  "form": "WLLLLLLLLLWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "BOS",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 27,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLLLLWLLLWLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "BOS",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 33,
+  "wins": 4,
+  "losses": 7,
+  "form": "LLLWLLWWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "BOS",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 37,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLWWLLLLLLLWLWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "BOS",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 29,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHA",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 2,
+  "form": "WWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHA",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLWWLLWLLWWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHA",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 38,
+  "wins": 5,
+  "losses": 9,
+  "form": "WWLLLWLLWWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHA",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 58,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLLLWLWWLLWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHA",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 3,
+  "wins": 6,
+  "losses": 5,
+  "form": "LWWWLWLLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHA",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 15,
+  "wins": 7,
+  "losses": 9,
+  "form": "WWLLWLLLWLLWWLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHA",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 19,
+  "wins": 2,
+  "losses": 4,
+  "form": "LLWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHI",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 1,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHI",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 21,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLWLLLLWLWWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHI",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 47,
+  "wins": 3,
+  "losses": 11,
+  "form": "LLWLLLLLLLWLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHI",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 39,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLLLLWLLLLWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHI",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 26,
+  "wins": 5,
+  "losses": 6,
+  "form": "LLWLLWWLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHI",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 31,
+  "wins": 7,
+  "losses": 9,
+  "form": "WLLLWWLWLLLWWLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHI",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CLE",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 23,
+  "wins": 3,
+  "losses": 2,
+  "form": "LLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CLE",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 31,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLWWWLWWLLLLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CLE",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 46,
+  "wins": 7,
+  "losses": 7,
+  "form": "WLLLLWWWWLLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CLE",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 84,
+  "wins": 3,
+  "losses": 12,
+  "form": "LLWLLLLLLLWLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CLE",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 22,
+  "wins": 5,
+  "losses": 6,
+  "form": "WWLWLWLLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "CLE",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 24,
+  "wins": 5,
+  "losses": 11,
+  "form": "LWLLLLWWLLLLWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "CLE",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 5,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DAL",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 17,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "DAL",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 35,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLLLWWWWLLWLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DAL",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 24,
+  "wins": 2,
+  "losses": 12,
+  "form": "LLLLLLWLLLLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DAL",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWWLLLLLWLWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DAL",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 14,
+  "wins": 2,
+  "losses": 9,
+  "form": "LLLLLWWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "DAL",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 39,
+  "wins": 6,
+  "losses": 10,
+  "form": "LLLLLWLWWWLLWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DAL",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 24,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DEN",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 1,
+  "losses": 4,
+  "form": "LWLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "DEN",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 36,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWWLWWLWWLWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DEN",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 13,
+  "wins": 8,
+  "losses": 6,
+  "form": "LWWWWWWLWLLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "DEN",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 36,
+  "wins": 8,
+  "losses": 7,
+  "form": "LLWLWWWWWWLLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "DEN",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 36,
+  "wins": 6,
+  "losses": 5,
+  "form": "LLLLWWWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DEN",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 39,
+  "wins": 7,
+  "losses": 9,
+  "form": "LLWWLLLWLLLLWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DEN",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 4,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWWLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "DET",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 17,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DET",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWWLWLWWWLWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "DET",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 19,
+  "wins": 12,
+  "losses": 2,
+  "form": "WWLWWWWWLWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DET",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWLLWWLWLWLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DET",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 35,
+  "wins": 7,
+  "losses": 4,
+  "form": "WWWLLWWWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DET",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 32,
+  "wins": 14,
+  "losses": 2,
+  "form": "WWWWWWWLWWWWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "DET",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 31,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "GSW",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "GSW",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 38,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWLWLWLWWWLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "GSW",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 24,
+  "wins": 11,
+  "losses": 3,
+  "form": "WWWWWLWLWWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "GSW",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 43,
+  "wins": 8,
+  "losses": 7,
+  "form": "LWLLWWWLLWWLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "GSW",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 12,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWWWWLWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "GSW",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 57,
+  "wins": 9,
+  "losses": 7,
+  "form": "LLLWLWLWWWLWWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "GSW",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 1,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "HOU",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 3,
+  "losses": 2,
+  "form": "WWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "HOU",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 19,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWLWLWWWLWLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "HOU",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 2,
+  "wins": 5,
+  "losses": 9,
+  "form": "LLLWWLWLLLLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "HOU",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 32,
+  "wins": 7,
+  "losses": 8,
+  "form": "LLLWWLWLLWWWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "HOU",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 43,
+  "wins": 5,
+  "losses": 6,
+  "form": "LWWLLLWLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "HOU",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 36,
+  "wins": 9,
+  "losses": 7,
+  "form": "WLWLWWLLWWWLWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "HOU",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 15,
+  "wins": 4,
+  "losses": 2,
+  "form": "WLWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "IND",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "IND",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 54,
+  "wins": 7,
+  "losses": 8,
+  "form": "LLWLWWLLLWWLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "IND",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 51,
+  "wins": 7,
+  "losses": 7,
+  "form": "WLLLWWWWWLWLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "IND",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 20,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLLWLWWWWLLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "IND",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 37,
+  "wins": 4,
+  "losses": 7,
+  "form": "WLLWLWLLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "IND",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 85,
+  "wins": 6,
+  "losses": 10,
+  "form": "LLWLWWWLLLWLLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "IND",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 2,
+  "wins": 3,
+  "losses": 3,
+  "form": "WWLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAC",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAC",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 16,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWLLWLWWWLWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAC",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 27,
+  "wins": 11,
+  "losses": 3,
+  "form": "WWLWLWWWWWWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAC",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 29,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWWWWWLLWWWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAC",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 19,
+  "wins": 6,
+  "losses": 5,
+  "form": "WLWLWLLWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAC",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 37,
+  "wins": 12,
+  "losses": 4,
+  "form": "WLWWWLWWLWWWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAC",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 4,
+  "losses": 2,
+  "form": "LWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAL",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 9,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAL",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 72,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWLWLWLWWWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAL",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 61,
+  "wins": 7,
+  "losses": 7,
+  "form": "WLLWLLLLWWWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAL",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWLWWWLLWWWLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAL",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 40,
+  "wins": 9,
+  "losses": 2,
+  "form": "WLWWLWWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAL",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 31,
+  "wins": 9,
+  "losses": 7,
+  "form": "WLWLLLWWWWLWWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAL",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 39,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MEM",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MEM",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 27,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWLLWWLLLLWWLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MEM",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 3,
+  "wins": 8,
+  "losses": 6,
+  "form": "WWWWLLLWWLLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MEM",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 38,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLWLWWLWLLLLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MEM",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 35,
+  "wins": 5,
+  "losses": 6,
+  "form": "LLWLLLWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MEM",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 33,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWLLWLWLWWWWWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MEM",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 16,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIA",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 2,
+  "losses": 3,
+  "form": "LLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIA",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 57,
+  "wins": 1,
+  "losses": 14,
+  "form": "LWLLLLLLLLLLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIA",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 39,
+  "wins": 4,
+  "losses": 10,
+  "form": "LLWLWWLLLWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIA",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 15,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWLLLLWWLLLWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIA",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 29,
+  "wins": 1,
+  "losses": 10,
+  "form": "LWLLLLLLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIA",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 77,
+  "wins": 2,
+  "losses": 14,
+  "form": "LLLLLLLLWLLWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIA",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 3,
+  "wins": 2,
+  "losses": 4,
+  "form": "WWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIL",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 3,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIL",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 16,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWWLLWWLWLLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIL",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 49,
+  "wins": 7,
+  "losses": 7,
+  "form": "WWLWLWLLLLLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIL",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 31,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWWLLLWWWWLWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIL",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 29,
+  "wins": 8,
+  "losses": 3,
+  "form": "WWWWLLWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIL",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 34,
+  "wins": 9,
+  "losses": 7,
+  "form": "LWWLWWLWLWWWLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIL",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 24,
+  "wins": 4,
+  "losses": 2,
+  "form": "LWWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIN",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 17,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIN",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 2,
+  "losses": 13,
+  "form": "LLLLLLLLLWLLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIN",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 32,
+  "wins": 6,
+  "losses": 8,
+  "form": "LWWLLLWLWLWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIN",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 57,
+  "wins": 7,
+  "losses": 8,
+  "form": "WWWLWLWLLLWLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIN",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 22,
+  "wins": 3,
+  "losses": 8,
+  "form": "WLLLWLLLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIN",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 24,
+  "wins": 6,
+  "losses": 10,
+  "form": "WLLLWWLLWLWWLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIN",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 24,
+  "wins": 2,
+  "losses": 4,
+  "form": "LLLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NOP",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 6,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "NOP",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 13,
+  "wins": 11,
+  "losses": 4,
+  "form": "LWWWLWLWWLWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NOP",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 0,
+  "wins": 9,
+  "losses": 5,
+  "form": "WWLWWWWWLWLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "NOP",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 11,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLWWWWLLWWLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NOP",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 42,
+  "wins": 9,
+  "losses": 2,
+  "form": "LWWWWWWWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NOP",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 46,
+  "wins": 13,
+  "losses": 3,
+  "form": "WWLWWWWWWLLWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NOP",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 38,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NYK",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 3,
+  "losses": 2,
+  "form": "WWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "NYK",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 43,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWWWWWLWLLWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "NYK",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 60,
+  "wins": 8,
+  "losses": 6,
+  "form": "WLLWWLLLWWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NYK",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 34,
+  "wins": 15,
+  "losses": 0,
+  "form": "WWWWWWWWWWWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NYK",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 22,
+  "wins": 7,
+  "losses": 4,
+  "form": "WLLWWWWLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NYK",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 5,
+  "wins": 9,
+  "losses": 7,
+  "form": "LLWWWWLWLLLWLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "NYK",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 14,
+  "wins": 3,
+  "losses": 3,
+  "form": "LLWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "OKC",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 4,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "OKC",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 36,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWWWWWWWLLLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "OKC",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 16,
+  "wins": 6,
+  "losses": 8,
+  "form": "LLWLLLWLWLWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "OKC",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWWLWWLWLLWLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "OKC",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 21,
+  "wins": 7,
+  "losses": 4,
+  "form": "WWWWLWWLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "OKC",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 56,
+  "wins": 13,
+  "losses": 3,
+  "form": "LWWWWWWLWLWWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "OKC",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 10,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "ORL",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "ORL",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 37,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWWLLLLLLLLLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "ORL",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 5,
+  "wins": 7,
+  "losses": 7,
+  "form": "LWWWLLWWLLLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "ORL",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 54,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLLWLLLWLWLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "ORL",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 25,
+  "wins": 2,
+  "losses": 9,
+  "form": "LLLLLLWLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "ORL",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 57,
+  "wins": 6,
+  "losses": 10,
+  "form": "LWLLLWLLLWLLWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "ORL",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 22,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHI",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 11,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHI",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 7,
+  "losses": 8,
+  "form": "LLLWLLWLWWWLWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHI",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 61,
+  "wins": 8,
+  "losses": 6,
+  "form": "WLWLWWLWWWWLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHI",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 39,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWWLWWWLLLLWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHI",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 6,
+  "wins": 4,
+  "losses": 7,
+  "form": "WLLWLWLLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHI",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 7,
+  "wins": 8,
+  "losses": 8,
+  "form": "LWWWLLWWLWLLWLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHI",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 4,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHX",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 8,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHX",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 44,
+  "wins": 8,
+  "losses": 7,
+  "form": "WLLWWWWLLWLLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHX",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 31,
+  "wins": 8,
+  "losses": 6,
+  "form": "LWLWWLWLWLWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHX",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 40,
+  "wins": 14,
+  "losses": 1,
+  "form": "WWWWWWWWWWLWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHX",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 17,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWWWLLWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHX",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 7,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWWLWWLLWWWWWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHX",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 3,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "POR",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 22,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "POR",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 16,
+  "wins": 11,
+  "losses": 4,
+  "form": "LWWWWLLWWLWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "POR",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 34,
+  "wins": 11,
+  "losses": 3,
+  "form": "LWWWWWLWWWWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "POR",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 9,
+  "losses": 6,
+  "form": "WLLWWLLWWLWLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "POR",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 21,
+  "wins": 7,
+  "losses": 4,
+  "form": "WLWWWLWWWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "POR",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 32,
+  "wins": 12,
+  "losses": 4,
+  "form": "LWWWWWLWLWLWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "POR",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 3,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAC",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 1,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAC",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 31,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWWWLLWWWWWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAC",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 19,
+  "wins": 12,
+  "losses": 2,
+  "form": "WWLWWWWLWWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAC",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 24,
+  "wins": 10,
+  "losses": 5,
+  "form": "LWWLLLLWWWWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAC",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 25,
+  "wins": 11,
+  "losses": 0,
+  "form": "WWWWWWWWWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAC",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 32,
+  "wins": 9,
+  "losses": 7,
+  "form": "WWLWWWLLWLWWWLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAC",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 8,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAS",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 19,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAS",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 4,
+  "losses": 11,
+  "form": "WLLLWLLLWLLWLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAS",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 43,
+  "wins": 1,
+  "losses": 13,
+  "form": "LLLLLLLLLLLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAS",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 13,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLLLLWWLLLWLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAS",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 17,
+  "wins": 4,
+  "losses": 7,
+  "form": "LLLLLWLWWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAS",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 29,
+  "wins": 7,
+  "losses": 9,
+  "form": "WWWWLLLLLWLLLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAS",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLLLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "TOR",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 11,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "TOR",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 54,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLLLWLWWWLLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "TOR",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 57,
+  "wins": 7,
+  "losses": 7,
+  "form": "WWLLWWLWLLLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "TOR",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 12,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLWLLLLLLWWLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "TOR",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 2,
+  "form": "LWWWWWWLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "TOR",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 35,
+  "wins": 8,
+  "losses": 8,
+  "form": "WLLLWWWWLLWLLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "TOR",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 8,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLLLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "UTA",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 23,
+  "wins": 4,
+  "losses": 1,
+  "form": "WLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "UTA",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 19,
+  "wins": 7,
+  "losses": 8,
+  "form": "LWWLLWWLLLWWLWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "UTA",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 8,
+  "wins": 8,
+  "losses": 6,
+  "form": "LWWWWLLWLWLWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "UTA",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 11,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWWWWLWLLLLWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "UTA",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 5,
+  "wins": 7,
+  "losses": 4,
+  "form": "WWLWWLWLWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "UTA",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 36,
+  "wins": 9,
+  "losses": 7,
+  "form": "LWLWLLWLWWWLLWWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "UTA",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 1,
+  "wins": 3,
+  "losses": 3,
+  "form": "LLWWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "WAS",
+  "month": "2022-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 28,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLWLW"
+ },
+ {
+  "season": "2022-23",
+  "team": "WAS",
+  "month": "2022-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 30,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWLLWWLLLLLLLWW"
+ },
+ {
+  "season": "2022-23",
+  "team": "WAS",
+  "month": "2022-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 54,
+  "wins": 2,
+  "losses": 12,
+  "form": "LLLLLLLLLWLWLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "WAS",
+  "month": "2023-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 17,
+  "wins": 3,
+  "losses": 12,
+  "form": "LWLLLWLLWLLLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "WAS",
+  "month": "2023-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 34,
+  "wins": 4,
+  "losses": 7,
+  "form": "WLLLLLWLWWL"
+ },
+ {
+  "season": "2022-23",
+  "team": "WAS",
+  "month": "2023-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 16,
+  "wins": 2,
+  "losses": 14,
+  "form": "LLLLWLLLWLLLLLLL"
+ },
+ {
+  "season": "2022-23",
+  "team": "WAS",
+  "month": "2023-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 14,
+  "wins": 0,
+  "losses": 6,
+  "form": "LLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "ATL",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 31,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "ATL",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 50,
+  "wins": 6,
+  "losses": 9,
+  "form": "WLLWLWLWLLWWLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "ATL",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 42,
+  "wins": 4,
+  "losses": 10,
+  "form": "LLWLLLLLLWLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "ATL",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 29,
+  "wins": 4,
+  "losses": 11,
+  "form": "LWLLLLLLLLWLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "ATL",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 2,
+  "wins": 0,
+  "losses": 11,
+  "form": "LLLLLLLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "ATL",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 33,
+  "wins": 7,
+  "losses": 9,
+  "form": "LLWLLWWLLWLLWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "ATL",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 27,
+  "wins": 2,
+  "losses": 4,
+  "form": "WWLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "BKN",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 9,
+  "wins": 4,
+  "losses": 1,
+  "form": "LWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BKN",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWWWWLWLWLWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BKN",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 45,
+  "wins": 12,
+  "losses": 2,
+  "form": "WLWWWWWWWWWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BKN",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 43,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLWLWWLWWWWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BKN",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 32,
+  "wins": 8,
+  "losses": 3,
+  "form": "WWLLLWWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BKN",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 10,
+  "wins": 11,
+  "losses": 5,
+  "form": "WLWLLWLWWWWWWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "BKN",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 4,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BOS",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 14,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BOS",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 35,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLLWWLWLLLLWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BOS",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 43,
+  "wins": 9,
+  "losses": 5,
+  "form": "WWLLWWLWWWWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BOS",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 4,
+  "wins": 11,
+  "losses": 4,
+  "form": "WLWWWWWWWWWLWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "BOS",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 11,
+  "wins": 9,
+  "losses": 2,
+  "form": "WLWWLWWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "BOS",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 64,
+  "wins": 8,
+  "losses": 8,
+  "form": "LLLWLWWWLWWLWWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "BOS",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHA",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 13,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHA",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 27,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWLWWWWLLLLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHA",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 6,
+  "wins": 3,
+  "losses": 11,
+  "form": "WLLWLLLLWLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHA",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 41,
+  "wins": 4,
+  "losses": 11,
+  "form": "WLLLLWLLLWWLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHA",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 15,
+  "wins": 3,
+  "losses": 8,
+  "form": "LWLWLWLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHA",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 36,
+  "wins": 3,
+  "losses": 13,
+  "form": "LWLWLLLLLLLLLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHA",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 11,
+  "wins": 0,
+  "losses": 6,
+  "form": "LLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHI",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 24,
+  "wins": 3,
+  "losses": 2,
+  "form": "WWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHI",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 55,
+  "wins": 8,
+  "losses": 7,
+  "form": "LWLWWLLLLLWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHI",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 37,
+  "wins": 10,
+  "losses": 4,
+  "form": "LWWWWWLWWLWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHI",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 30,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLLWWWLWWWLLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHI",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 40,
+  "wins": 6,
+  "losses": 5,
+  "form": "LWWWWLLLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHI",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 20,
+  "wins": 9,
+  "losses": 7,
+  "form": "LWWWWLWLLLWLLWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHI",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 16,
+  "wins": 5,
+  "losses": 1,
+  "form": "LWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "CLE",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 14,
+  "wins": 2,
+  "losses": 3,
+  "form": "WLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "CLE",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 34,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWLLWWLWWWLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CLE",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 47,
+  "wins": 7,
+  "losses": 7,
+  "form": "LWLLWWWWWWLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CLE",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 52,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLLLLLWWLLLWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "CLE",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 28,
+  "wins": 6,
+  "losses": 5,
+  "form": "WWWWLLLWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "CLE",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 14,
+  "wins": 9,
+  "losses": 7,
+  "form": "LLWWWLWLWWLWLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "CLE",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 22,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWWLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DAL",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 17,
+  "wins": 2,
+  "losses": 3,
+  "form": "WLWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DAL",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 38,
+  "wins": 11,
+  "losses": 4,
+  "form": "WLWWWWWWWWWWLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DAL",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 33,
+  "wins": 7,
+  "losses": 7,
+  "form": "LWWLWLLLLLWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DAL",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 30,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLLLLWWLWWWLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DAL",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 72,
+  "wins": 8,
+  "losses": 3,
+  "form": "WWWLLWWWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DAL",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 41,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWWLLWLWLWWWLWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DAL",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DEN",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 5,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DEN",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 20,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWWLWWWWWWLWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DEN",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 62,
+  "wins": 6,
+  "losses": 8,
+  "form": "WWLLWLLLLLWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DEN",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 63,
+  "wins": 12,
+  "losses": 3,
+  "form": "WLWLWWWWWWWWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DEN",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 14,
+  "wins": 4,
+  "losses": 7,
+  "form": "LLWLWLLLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DEN",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 57,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWWLLWWWWWWLWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DEN",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 8,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DET",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 11,
+  "wins": 3,
+  "losses": 2,
+  "form": "WWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DET",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 33,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWWLWLWWLWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DET",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 15,
+  "wins": 8,
+  "losses": 6,
+  "form": "WLWWWWLLLWWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DET",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 15,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWWWLLWWWLWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DET",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 17,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWWWWLLWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "DET",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 20,
+  "wins": 8,
+  "losses": 8,
+  "form": "WLWLLLWWWWLLWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "DET",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 13,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "GSW",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 15,
+  "wins": 3,
+  "losses": 2,
+  "form": "LLWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "GSW",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWLWWLWWWLWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "GSW",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 1,
+  "wins": 8,
+  "losses": 6,
+  "form": "WWWLWWLLLWLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "GSW",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 16,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWLLLLWWLWWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "GSW",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 17,
+  "wins": 5,
+  "losses": 6,
+  "form": "WLLLWWLWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "GSW",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 39,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWLLWWWLWWWLWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "GSW",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 31,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "HOU",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 20,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "HOU",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 13,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWWLLLLWLWLLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "HOU",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 37,
+  "wins": 9,
+  "losses": 5,
+  "form": "WWWWLLWWWLWWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "HOU",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 43,
+  "wins": 8,
+  "losses": 7,
+  "form": "LWWWLWLLLLWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "HOU",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 60,
+  "wins": 6,
+  "losses": 5,
+  "form": "WWWLLLWWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "HOU",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 30,
+  "wins": 6,
+  "losses": 10,
+  "form": "LLLWWWLLLLWLLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "HOU",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 16,
+  "wins": 2,
+  "losses": 4,
+  "form": "LLLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "IND",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "IND",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 2,
+  "losses": 13,
+  "form": "LLLLLLLLLWLLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "IND",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 65,
+  "wins": 9,
+  "losses": 5,
+  "form": "WWLWLWWWLLWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "IND",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 71,
+  "wins": 2,
+  "losses": 13,
+  "form": "LLLWLLLWLLLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "IND",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 24,
+  "wins": 1,
+  "losses": 10,
+  "form": "LLLLLLLLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "IND",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 37,
+  "wins": 4,
+  "losses": 12,
+  "form": "WLLLLLLLWWLLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "IND",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 11,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAC",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 31,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAC",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 34,
+  "wins": 9,
+  "losses": 6,
+  "form": "WLWLWLLWLWWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAC",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 5,
+  "form": "LWLLWWWWWWLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAC",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 29,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWLLWWLWWLWWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAC",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 10,
+  "wins": 8,
+  "losses": 3,
+  "form": "LWWLWWWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAC",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 43,
+  "wins": 11,
+  "losses": 5,
+  "form": "WLWWLWLWWWWLWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAC",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAL",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 7,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAL",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 22,
+  "wins": 8,
+  "losses": 7,
+  "form": "LWWWWWLLWWLLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAL",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 29,
+  "wins": 5,
+  "losses": 9,
+  "form": "LLLLLLLWWLWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAL",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWWLWWLWWLWLLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAL",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 30,
+  "wins": 3,
+  "losses": 8,
+  "form": "LLWWWLLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAL",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 19,
+  "wins": 4,
+  "losses": 12,
+  "form": "WWLLLLLLLWLLLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAL",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 11,
+  "wins": 2,
+  "losses": 4,
+  "form": "WWLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MEM",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 5,
+  "losses": 0,
+  "form": "WWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MEM",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 10,
+  "losses": 5,
+  "form": "LWWLLWWLWWWWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MEM",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 20,
+  "wins": 11,
+  "losses": 3,
+  "form": "WLWWWLLWWWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MEM",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 21,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWLWWLWLWWWLWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MEM",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 15,
+  "wins": 5,
+  "losses": 6,
+  "form": "LLWWLWLWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MEM",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 55,
+  "wins": 11,
+  "losses": 5,
+  "form": "LWWWWWWLWWLLWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MEM",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 16,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIA",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 4,
+  "wins": 5,
+  "losses": 0,
+  "form": "WWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIA",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 29,
+  "wins": 6,
+  "losses": 9,
+  "form": "WLWLWLLLWWLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIA",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 92,
+  "wins": 11,
+  "losses": 3,
+  "form": "WWLWWLWWLWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIA",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 60,
+  "wins": 11,
+  "losses": 4,
+  "form": "WLLWLWWLWWWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIA",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 0,
+  "wins": 8,
+  "losses": 3,
+  "form": "LWWWWWWLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIA",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 21,
+  "wins": 14,
+  "losses": 2,
+  "form": "WWWWWLWWLWWWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIA",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 1,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIL",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 19,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIL",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 61,
+  "wins": 8,
+  "losses": 7,
+  "form": "LLWLWWLWWWLWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIL",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 32,
+  "wins": 6,
+  "losses": 8,
+  "form": "WLWLLWLWLLLLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIL",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 39,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLLWLWWLLLLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIL",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 5,
+  "wins": 5,
+  "losses": 6,
+  "form": "LWLLWWWLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIL",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 3,
+  "wins": 7,
+  "losses": 9,
+  "form": "LWLLWLLLWWWLLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIL",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 46,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIN",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 23,
+  "wins": 1,
+  "losses": 4,
+  "form": "WLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIN",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWLWLWWLLWLLLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIN",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 18,
+  "wins": 4,
+  "losses": 10,
+  "form": "LLLLLWLWLLLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIN",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 14,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLLLLLLWWWWLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIN",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 28,
+  "wins": 3,
+  "losses": 8,
+  "form": "LWWLWLLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIN",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 57,
+  "wins": 4,
+  "losses": 12,
+  "form": "LWLWLLWLLLLLWLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIN",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 32,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "NOP",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 18,
+  "wins": 2,
+  "losses": 3,
+  "form": "WLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "NOP",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 60,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWWWLWLLLLLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "NOP",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 33,
+  "wins": 4,
+  "losses": 10,
+  "form": "LWLLLLWWLLLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "NOP",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 65,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLWLLWLLWLLLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "NOP",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 42,
+  "wins": 4,
+  "losses": 7,
+  "form": "LWLLWLWLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "NOP",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 23,
+  "wins": 9,
+  "losses": 7,
+  "form": "LWLLWLWWWWLLWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "NOP",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 2,
+  "wins": 3,
+  "losses": 3,
+  "form": "LWWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "NYK",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 16,
+  "wins": 3,
+  "losses": 2,
+  "form": "WWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "NYK",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 38,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLLLLWWWLLLWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "NYK",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 13,
+  "wins": 10,
+  "losses": 4,
+  "form": "LWWWWWWLLWWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "NYK",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 48,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWLLWLWWLWLWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "NYK",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 32,
+  "wins": 7,
+  "losses": 4,
+  "form": "WLWWLWLWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "NYK",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 67,
+  "wins": 10,
+  "losses": 6,
+  "form": "WWWLWWWWLWLWLWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "NYK",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 5,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "OKC",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "OKC",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWLWWWLLLWLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "OKC",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 47,
+  "wins": 7,
+  "losses": 7,
+  "form": "LWLLWLLWWLWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "OKC",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 39,
+  "wins": 8,
+  "losses": 7,
+  "form": "WLLLWWLWLLWWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "OKC",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 16,
+  "wins": 8,
+  "losses": 3,
+  "form": "LWWWLWWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "OKC",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 50,
+  "wins": 6,
+  "losses": 10,
+  "form": "LLWLLLWLWWLLWWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "OKC",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 1,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "ORL",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "ORL",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 33,
+  "wins": 8,
+  "losses": 7,
+  "form": "LLLLWWLWWLWWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "ORL",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 15,
+  "wins": 6,
+  "losses": 8,
+  "form": "LWLWWLLLLLWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "ORL",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLWLWLLLLWWLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "ORL",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 9,
+  "wins": 6,
+  "losses": 5,
+  "form": "WLLLLLWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "ORL",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 39,
+  "wins": 8,
+  "losses": 8,
+  "form": "LWLLWWWWLLWLLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "ORL",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 5,
+  "wins": 0,
+  "losses": 6,
+  "form": "LLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHI",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 11,
+  "wins": 3,
+  "losses": 2,
+  "form": "LLWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHI",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 3,
+  "losses": 12,
+  "form": "LLLLLLWLWWLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHI",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 6,
+  "wins": 6,
+  "losses": 8,
+  "form": "WLWWLLLWLLWWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHI",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 32,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLLLWWWLLLLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHI",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 28,
+  "wins": 5,
+  "losses": 6,
+  "form": "WLWLLWWLWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHI",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 40,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLLLWWLLWLLLWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHI",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 4,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLWLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHX",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 13,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHX",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 30,
+  "wins": 4,
+  "losses": 11,
+  "form": "LWLLLLLWLLLLLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHX",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 23,
+  "wins": 6,
+  "losses": 8,
+  "form": "WWLLWLLWLLLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHX",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 17,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWWLWLLWLLWLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHX",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 28,
+  "wins": 5,
+  "losses": 6,
+  "form": "WLWLWWLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHX",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 58,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLWLLLLWLWLWLWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHX",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 11,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "POR",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "POR",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 45,
+  "wins": 5,
+  "losses": 10,
+  "form": "WWLWLWLLWLLLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "POR",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 66,
+  "wins": 5,
+  "losses": 9,
+  "form": "LLLWWWLLWLLLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "POR",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 17,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLWLWLWLLWLWWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "POR",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 4,
+  "wins": 3,
+  "losses": 8,
+  "form": "LLLWLLLWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "POR",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 50,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLLLWWLLWLLLWWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "POR",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 26,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAC",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 4,
+  "wins": 5,
+  "losses": 0,
+  "form": "WWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAC",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 86,
+  "wins": 8,
+  "losses": 7,
+  "form": "LWLLWWWWWLLLLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAC",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 31,
+  "wins": 10,
+  "losses": 4,
+  "form": "WLLWLWWWWLWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAC",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 37,
+  "wins": 11,
+  "losses": 4,
+  "form": "WLLWLWWWWLWWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAC",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 17,
+  "wins": 4,
+  "losses": 7,
+  "form": "WWWLLLLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAC",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 24,
+  "wins": 10,
+  "losses": 6,
+  "form": "LLWWLLWWWLWLWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAC",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 9,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAS",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 8,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAS",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 14,
+  "wins": 8,
+  "losses": 7,
+  "form": "LWWWWLWWWLLLWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAS",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 33,
+  "wins": 12,
+  "losses": 2,
+  "form": "WWWWWWWWWLWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAS",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 15,
+  "wins": 10,
+  "losses": 5,
+  "form": "LLWWWWWWLLLWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAS",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 0,
+  "wins": 7,
+  "losses": 4,
+  "form": "WWWLWWLWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAS",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 44,
+  "wins": 5,
+  "losses": 11,
+  "form": "WWWLLLLLLLLWWLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAS",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 12,
+  "wins": 3,
+  "losses": 3,
+  "form": "WWLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "TOR",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 24,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "TOR",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 57,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWLLWLLLWWLWLWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "TOR",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 33,
+  "wins": 10,
+  "losses": 4,
+  "form": "WLWWWWWWLLWWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "TOR",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 35,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWLLWWWWWLLWWWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "TOR",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 32,
+  "wins": 1,
+  "losses": 10,
+  "form": "LLLLLLWLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "TOR",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 53,
+  "wins": 6,
+  "losses": 10,
+  "form": "LLLLWWLLWWWLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "TOR",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 10,
+  "wins": 2,
+  "losses": 4,
+  "form": "LLLLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "UTA",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 11,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "UTA",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 22,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLLWWLWLWLWLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "UTA",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 35,
+  "wins": 6,
+  "losses": 8,
+  "form": "LLWWLWLWLLWWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "UTA",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 42,
+  "wins": 10,
+  "losses": 5,
+  "form": "WLLWWLWWWLWWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "UTA",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 8,
+  "wins": 2,
+  "losses": 9,
+  "form": "LLWLLLLWLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "UTA",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 29,
+  "wins": 6,
+  "losses": 10,
+  "form": "LLWLLLLWWWLLWLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "UTA",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 15,
+  "wins": 4,
+  "losses": 2,
+  "form": "LWWLWW"
+ },
+ {
+  "season": "2023-24",
+  "team": "WAS",
+  "month": "2023-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 8,
+  "wins": 2,
+  "losses": 3,
+  "form": "WWLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "WAS",
+  "month": "2023-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 20,
+  "wins": 3,
+  "losses": 12,
+  "form": "LLLLLLLWLWWLLLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "WAS",
+  "month": "2023-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 41,
+  "wins": 5,
+  "losses": 9,
+  "form": "WLLWLWLLWLLLLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "WAS",
+  "month": "2024-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 2,
+  "wins": 8,
+  "losses": 7,
+  "form": "LLLLWWWLWWWLWWL"
+ },
+ {
+  "season": "2023-24",
+  "team": "WAS",
+  "month": "2024-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 33,
+  "wins": 7,
+  "losses": 4,
+  "form": "WLWWLLWWWLW"
+ },
+ {
+  "season": "2023-24",
+  "team": "WAS",
+  "month": "2024-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 53,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLWLWWLLLLLLWWLL"
+ },
+ {
+  "season": "2023-24",
+  "team": "WAS",
+  "month": "2024-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 15,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "ATL",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 5,
+  "losses": 0,
+  "form": "WWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "ATL",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 4,
+  "wins": 8,
+  "losses": 7,
+  "form": "WLWLLWWWWWLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "ATL",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 5,
+  "form": "WLWLWWWWLLWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "ATL",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 39,
+  "wins": 10,
+  "losses": 5,
+  "form": "LLWLWWWWWWWLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "ATL",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 23,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWLWWWWLWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "ATL",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 47,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWWWLWLWLLWWLWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "ATL",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 21,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "BKN",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 16,
+  "wins": 4,
+  "losses": 1,
+  "form": "WLWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "BKN",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 24,
+  "wins": 10,
+  "losses": 5,
+  "form": "LWWWLWWLLWLWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "BKN",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 53,
+  "wins": 12,
+  "losses": 2,
+  "form": "WWWLWWLWWWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "BKN",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWLLLWWLLWWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "BKN",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 15,
+  "wins": 8,
+  "losses": 3,
+  "form": "WWWLWWWLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "BKN",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 45,
+  "wins": 9,
+  "losses": 7,
+  "form": "WLWLWLLWLLWWWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "BKN",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 31,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "BOS",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "BOS",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 4,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWWWWWLLLLWLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "BOS",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 49,
+  "wins": 5,
+  "losses": 9,
+  "form": "WLLLLWWLWLLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "BOS",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 30,
+  "wins": 10,
+  "losses": 5,
+  "form": "LWWWWLLWLWWWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "BOS",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 42,
+  "wins": 4,
+  "losses": 7,
+  "form": "WLLLWLLWWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "BOS",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 29,
+  "wins": 10,
+  "losses": 6,
+  "form": "WWLLLWLWLWWWWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "BOS",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 11,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHA",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 11,
+  "wins": 5,
+  "losses": 0,
+  "form": "WWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHA",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 56,
+  "wins": 13,
+  "losses": 2,
+  "form": "WWLWWWWWWWWWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHA",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 25,
+  "wins": 10,
+  "losses": 4,
+  "form": "LWLWLLWWWWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHA",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 13,
+  "losses": 2,
+  "form": "WLWWWWLWWWWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHA",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 45,
+  "wins": 6,
+  "losses": 5,
+  "form": "WWWLWLWLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHA",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 19,
+  "wins": 7,
+  "losses": 9,
+  "form": "LWWLLWLLWWWWLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHA",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 33,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHI",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 24,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHI",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 7,
+  "losses": 8,
+  "form": "LWLWLLWLWWLLLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHI",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 30,
+  "wins": 7,
+  "losses": 7,
+  "form": "LWWLLLLWWWLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHI",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 5,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWWWWLWWLLLLWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHI",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 30,
+  "wins": 6,
+  "losses": 5,
+  "form": "WLWWWLWLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHI",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 0,
+  "wins": 7,
+  "losses": 9,
+  "form": "LLLLLWLWWWLWLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHI",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 3,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "CLE",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 9,
+  "wins": 1,
+  "losses": 4,
+  "form": "LWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CLE",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 24,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLLLLWLWWWWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CLE",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 23,
+  "wins": 5,
+  "losses": 9,
+  "form": "WWWLLLLLLLLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CLE",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 21,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLLLWLWWLLLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CLE",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 56,
+  "wins": 5,
+  "losses": 6,
+  "form": "LWWWWLLLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CLE",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 23,
+  "wins": 5,
+  "losses": 11,
+  "form": "WLWLLLLWLWLLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "CLE",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 17,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "DAL",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DAL",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 41,
+  "wins": 3,
+  "losses": 12,
+  "form": "WLLLLLLLLWLLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DAL",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 50,
+  "wins": 5,
+  "losses": 9,
+  "form": "LWLLLWWLWLLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DAL",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 5,
+  "losses": 10,
+  "form": "WWWLWWLLLLLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "DAL",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 17,
+  "wins": 2,
+  "losses": 9,
+  "form": "LLWWLLLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "DAL",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 16,
+  "wins": 7,
+  "losses": 9,
+  "form": "WLWLLWWLWLLLWLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DAL",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 27,
+  "wins": 2,
+  "losses": 4,
+  "form": "LLLLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DEN",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "DEN",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 45,
+  "wins": 7,
+  "losses": 8,
+  "form": "WWLWLLWWLLLWLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DEN",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 11,
+  "wins": 6,
+  "losses": 8,
+  "form": "LLWLLWLLWWLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DEN",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 31,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLLLWWLWWWWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "DEN",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 35,
+  "wins": 7,
+  "losses": 4,
+  "form": "WLWWWLLWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DEN",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 23,
+  "wins": 9,
+  "losses": 7,
+  "form": "WWWWLLLWWLWWLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DEN",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 12,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "DET",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DET",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 19,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWLWWLLLWWLWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DET",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 36,
+  "wins": 8,
+  "losses": 6,
+  "form": "LWLWLWWWLLWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DET",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 9,
+  "losses": 6,
+  "form": "WLWLWWLWWLLWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "DET",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 32,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWWWWWWLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "DET",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 16,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWWLLLWWLWWLWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "DET",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 22,
+  "wins": 3,
+  "losses": 3,
+  "form": "WWLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "GSW",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 3,
+  "form": "WLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "GSW",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 8,
+  "losses": 7,
+  "form": "LWWWWWWLWLLLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "GSW",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 35,
+  "wins": 3,
+  "losses": 11,
+  "form": "LWLLLLWLLLLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "GSW",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 23,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLWLLLWLLLWLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "GSW",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 47,
+  "wins": 5,
+  "losses": 6,
+  "form": "WLLWWLLWLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "GSW",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 5,
+  "wins": 5,
+  "losses": 11,
+  "form": "WLWLLLLLLLWWLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "GSW",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 20,
+  "wins": 3,
+  "losses": 3,
+  "form": "LLWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "HOU",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 1,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "HOU",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 45,
+  "wins": 7,
+  "losses": 8,
+  "form": "LLLLWWLWWWWWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "HOU",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 54,
+  "wins": 4,
+  "losses": 10,
+  "form": "LWWLWLLWLLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "HOU",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 43,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLWLWLLLLLLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "HOU",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 22,
+  "wins": 6,
+  "losses": 5,
+  "form": "LWWLWWLLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "HOU",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 14,
+  "wins": 6,
+  "losses": 10,
+  "form": "LWLWLWLLLLWWLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "HOU",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 14,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLWLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "IND",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 36,
+  "wins": 2,
+  "losses": 3,
+  "form": "WLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "IND",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 37,
+  "wins": 12,
+  "losses": 3,
+  "form": "WLLWWWWWWWWWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "IND",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 24,
+  "wins": 9,
+  "losses": 5,
+  "form": "LWLWWWWWWWLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "IND",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLWLWWLWWLWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "IND",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 40,
+  "wins": 7,
+  "losses": 4,
+  "form": "LLWLWWWWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "IND",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 34,
+  "wins": 10,
+  "losses": 6,
+  "form": "WLWWLWWLWWWWLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "IND",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 11,
+  "wins": 3,
+  "losses": 3,
+  "form": "WWWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAC",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 9,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAC",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 42,
+  "wins": 2,
+  "losses": 13,
+  "form": "LLLLLLWWLLLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAC",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 66,
+  "wins": 2,
+  "losses": 12,
+  "form": "WLLLLLLLLLLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAC",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 47,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLWLLLLWLWWLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAC",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 16,
+  "wins": 3,
+  "losses": 8,
+  "form": "LLWLLLWLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAC",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 50,
+  "wins": 4,
+  "losses": 12,
+  "form": "WLLLWLLLLLLLLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAC",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 3,
+  "form": "WWWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAL",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 1,
+  "losses": 4,
+  "form": "WLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAL",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 11,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWWLWWLWLWWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAL",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 26,
+  "wins": 5,
+  "losses": 9,
+  "form": "LLLWLWWLLLWWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAL",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 38,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLWLLLLLLWWWLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAL",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 34,
+  "wins": 3,
+  "losses": 8,
+  "form": "LLLLLLLWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAL",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 16,
+  "wins": 8,
+  "losses": 8,
+  "form": "LLLLWWLWWWWLWWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAL",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 13,
+  "wins": 3,
+  "losses": 3,
+  "form": "LWLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "MEM",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 3,
+  "form": "LLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MEM",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 52,
+  "wins": 6,
+  "losses": 9,
+  "form": "WLWLLLLWWLLLLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "MEM",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 56,
+  "wins": 6,
+  "losses": 8,
+  "form": "LLWLLWLWLWWLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MEM",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 64,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLLLLWWWLWWLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MEM",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 14,
+  "wins": 4,
+  "losses": 7,
+  "form": "LLLWLWWLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MEM",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 18,
+  "wins": 7,
+  "losses": 9,
+  "form": "LWLLLLWWLLWWLLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "MEM",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 9,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIA",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 7,
+  "wins": 1,
+  "losses": 4,
+  "form": "WLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIA",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 36,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLWWLLWWLLLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIA",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 19,
+  "wins": 3,
+  "losses": 11,
+  "form": "LLLLWWWLLLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIA",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 37,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLWWLLLLLWLLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIA",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 38,
+  "wins": 4,
+  "losses": 7,
+  "form": "LWWLLLWLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIA",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 17,
+  "wins": 6,
+  "losses": 10,
+  "form": "LWLLLLWLLLLWWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIA",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 10,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLWLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIL",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 28,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIL",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 45,
+  "wins": 6,
+  "losses": 9,
+  "form": "WLLWLWWLWWLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIL",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 61,
+  "wins": 2,
+  "losses": 12,
+  "form": "LLWLLWLLLLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIL",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 19,
+  "wins": 3,
+  "losses": 12,
+  "form": "LLLLLWWLLLLLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIL",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 26,
+  "wins": 3,
+  "losses": 8,
+  "form": "LLLWLWLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIL",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 39,
+  "wins": 2,
+  "losses": 14,
+  "form": "LLLLLLLWLLLLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIL",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 27,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIN",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 16,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIN",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 27,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWLWWLWWLLLLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIN",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 41,
+  "wins": 7,
+  "losses": 7,
+  "form": "WWLLLWWLWLLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIN",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 27,
+  "wins": 10,
+  "losses": 5,
+  "form": "LWLLWWWWLLWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIN",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 9,
+  "wins": 4,
+  "losses": 7,
+  "form": "LWLLLWLLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIN",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 49,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLWLLLWLWWLWLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIN",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 18,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "NOP",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "NOP",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 17,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLWLWWLLWLWWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "NOP",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 26,
+  "wins": 10,
+  "losses": 4,
+  "form": "WLWWLWLWWWWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "NOP",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWWWLLLWWWWLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "NOP",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 30,
+  "wins": 8,
+  "losses": 3,
+  "form": "WLWWLLWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "NOP",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 19,
+  "wins": 9,
+  "losses": 7,
+  "form": "WLLWWWWLLWWWLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "NOP",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 22,
+  "wins": 5,
+  "losses": 1,
+  "form": "WLWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "NYK",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 2,
+  "losses": 3,
+  "form": "WWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "NYK",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 47,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWWLLWLLLWLLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "NYK",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 13,
+  "wins": 4,
+  "losses": 10,
+  "form": "LLLLWLLWLLWLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "NYK",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 36,
+  "wins": 5,
+  "losses": 10,
+  "form": "LWLLWWWLLLLLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "NYK",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 12,
+  "wins": 1,
+  "losses": 10,
+  "form": "LWLLLLLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "NYK",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 29,
+  "wins": 1,
+  "losses": 15,
+  "form": "LLWLLLLLLLLLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "NYK",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 27,
+  "wins": 0,
+  "losses": 6,
+  "form": "LLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "OKC",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 17,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "OKC",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWLWWWWLLLWWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "OKC",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 22,
+  "wins": 7,
+  "losses": 7,
+  "form": "LWWLWLLLWWLLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "OKC",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 78,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLLWLLLLLWWLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "OKC",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 33,
+  "wins": 3,
+  "losses": 8,
+  "form": "WLLLLLLWWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "OKC",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 46,
+  "wins": 9,
+  "losses": 7,
+  "form": "WWWLWWLWLLLLLWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "OKC",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 6,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "ORL",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 45,
+  "wins": 5,
+  "losses": 0,
+  "form": "WWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "ORL",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 35,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLWWLWWWWLLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "ORL",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 12,
+  "wins": 11,
+  "losses": 3,
+  "form": "WWLWLLWWWWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "ORL",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 35,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWLWWWLLWWWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "ORL",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWWWWWWLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "ORL",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 32,
+  "wins": 13,
+  "losses": 3,
+  "form": "WWWWWWLWWWLWWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "ORL",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 11,
+  "wins": 5,
+  "losses": 1,
+  "form": "WLWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHI",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHI",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 30,
+  "wins": 11,
+  "losses": 4,
+  "form": "WLWWWLWWWWWLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHI",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 54,
+  "wins": 10,
+  "losses": 4,
+  "form": "WWWWWWLLWWWWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHI",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 71,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWLWLLWWWLWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHI",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 20,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWWLWWWWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHI",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 1,
+  "wins": 11,
+  "losses": 5,
+  "form": "LLWLWWWLWWLWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHI",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 4,
+  "wins": 3,
+  "losses": 3,
+  "form": "WWLWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHX",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 3,
+  "form": "LLLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHX",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 42,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWWWLLWLWWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHX",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 44,
+  "wins": 8,
+  "losses": 6,
+  "form": "LLWWLLWLWLWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHX",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 41,
+  "wins": 11,
+  "losses": 4,
+  "form": "WLWLWLWWWLWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHX",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 16,
+  "wins": 7,
+  "losses": 4,
+  "form": "LLWWWLWWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHX",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 15,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWWWWLWLWLWLWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHX",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 22,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "POR",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "POR",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 63,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLLLWWWLWWWLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "POR",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 70,
+  "wins": 10,
+  "losses": 4,
+  "form": "WWLWWWWWLLWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "POR",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWLLLWWWWWLWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "POR",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 11,
+  "wins": 5,
+  "losses": 6,
+  "form": "LLLWLLWWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "POR",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 42,
+  "wins": 7,
+  "losses": 9,
+  "form": "WWLWWLLWLLLWLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "POR",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 1,
+  "losses": 5,
+  "form": "WLLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAC",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 2,
+  "wins": 4,
+  "losses": 1,
+  "form": "LWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAC",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 17,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLWLLWLWLLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAC",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 41,
+  "wins": 7,
+  "losses": 7,
+  "form": "WLWWLLLLLWWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAC",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 42,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLLLLWWLWWLLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAC",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 5,
+  "wins": 6,
+  "losses": 5,
+  "form": "WWWLLWLWWLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAC",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 35,
+  "wins": 5,
+  "losses": 11,
+  "form": "LWLLWWLWLLLLLLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAC",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAS",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 5,
+  "losses": 0,
+  "form": "WWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAS",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWWWLWLWLLWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAS",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 70,
+  "wins": 8,
+  "losses": 6,
+  "form": "LWWLWLWWWLLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAS",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 34,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWLWWLLLWWWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAS",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 23,
+  "wins": 7,
+  "losses": 4,
+  "form": "WWWWWLLWLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAS",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 34,
+  "wins": 10,
+  "losses": 6,
+  "form": "WWLLWLLWLLWWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAS",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 18,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "TOR",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 15,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "TOR",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 44,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLLLLLLLWWLWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "TOR",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 30,
+  "wins": 1,
+  "losses": 13,
+  "form": "LLLLLLLLLLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "TOR",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 68,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWWLLWWWLLWWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "TOR",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 40,
+  "wins": 3,
+  "losses": 8,
+  "form": "LWLLLWLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "TOR",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 43,
+  "wins": 5,
+  "losses": 11,
+  "form": "LWWLLWLLLLLLLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "TOR",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 18,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "UTA",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 14,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "UTA",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWLWWWLWWWLWWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "UTA",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 38,
+  "wins": 7,
+  "losses": 7,
+  "form": "LLLLWWWWLWWLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "UTA",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 7,
+  "wins": 10,
+  "losses": 5,
+  "form": "LWLLWWWWWLWLWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "UTA",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 18,
+  "wins": 4,
+  "losses": 7,
+  "form": "WLLLWWLWLLL"
+ },
+ {
+  "season": "2024-25",
+  "team": "UTA",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 6,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLLWLLLWWLLWLLWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "UTA",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 6,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "WAS",
+  "month": "2024-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "WAS",
+  "month": "2024-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 63,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWLWWWWLLWWLWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "WAS",
+  "month": "2024-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 22,
+  "wins": 8,
+  "losses": 6,
+  "form": "WWWWLLWLLWLWWL"
+ },
+ {
+  "season": "2024-25",
+  "team": "WAS",
+  "month": "2025-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 15,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWLWWWWLLWWWLLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "WAS",
+  "month": "2025-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 53,
+  "wins": 8,
+  "losses": 3,
+  "form": "WWWWLWLLWWW"
+ },
+ {
+  "season": "2024-25",
+  "team": "WAS",
+  "month": "2025-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 56,
+  "wins": 9,
+  "losses": 7,
+  "form": "WWLWLWLLLWLWWWLW"
+ },
+ {
+  "season": "2024-25",
+  "team": "WAS",
+  "month": "2025-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 13,
+  "wins": 4,
+  "losses": 2,
+  "form": "WLWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "ATL",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 18,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "ATL",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 8,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLLLWWWLWWWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "ATL",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 43,
+  "wins": 6,
+  "losses": 8,
+  "form": "LLLWWLLLWLLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "ATL",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 9,
+  "losses": 6,
+  "form": "LLWWWLWLWWLWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "ATL",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 14,
+  "wins": 7,
+  "losses": 4,
+  "form": "WLWWWLLLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "ATL",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 16,
+  "wins": 7,
+  "losses": 9,
+  "form": "WWWWLWLLWWLLLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "ATL",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 28,
+  "wins": 5,
+  "losses": 1,
+  "form": "WWWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BKN",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 8,
+  "wins": 2,
+  "losses": 3,
+  "form": "LLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BKN",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 38,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWLLLWWLWLWWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BKN",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 12,
+  "wins": 8,
+  "losses": 6,
+  "form": "WLWLWWWWLLLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BKN",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWLWWLLLWWLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BKN",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 3,
+  "wins": 6,
+  "losses": 5,
+  "form": "LWWLWWWLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "BKN",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 38,
+  "wins": 10,
+  "losses": 6,
+  "form": "WWWLWWWLWLLWWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BKN",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 12,
+  "wins": 5,
+  "losses": 1,
+  "form": "WLWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BOS",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 7,
+  "wins": 2,
+  "losses": 3,
+  "form": "WLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "BOS",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 24,
+  "wins": 11,
+  "losses": 4,
+  "form": "LWWWLWWLWWWWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "BOS",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 47,
+  "wins": 8,
+  "losses": 6,
+  "form": "LLLLLWLWWWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BOS",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 6,
+  "losses": 9,
+  "form": "WLLLLLWLWWLLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BOS",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 0,
+  "wins": 10,
+  "losses": 1,
+  "form": "WLWWWWWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BOS",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 37,
+  "wins": 10,
+  "losses": 6,
+  "form": "WLWWWWLLWLLWLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "BOS",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 42,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHA",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHA",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 30,
+  "wins": 2,
+  "losses": 13,
+  "form": "WLLLLLLLLLLLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHA",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 36,
+  "wins": 2,
+  "losses": 12,
+  "form": "LLLWLLLLWLLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHA",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 74,
+  "wins": 5,
+  "losses": 10,
+  "form": "LLLLLLLLLWWWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHA",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 42,
+  "wins": 3,
+  "losses": 8,
+  "form": "LLWLWLWLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHA",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 20,
+  "wins": 2,
+  "losses": 14,
+  "form": "WLLLLLLLLLLLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHA",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHI",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHI",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 9,
+  "wins": 3,
+  "losses": 12,
+  "form": "LWLLLLLWLWLLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHI",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 14,
+  "wins": 1,
+  "losses": 13,
+  "form": "WLLLLLLLLLLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHI",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 63,
+  "wins": 2,
+  "losses": 13,
+  "form": "LLWLLWLLLLLLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHI",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 4,
+  "wins": 2,
+  "losses": 9,
+  "form": "LLLLLWWLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHI",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 41,
+  "wins": 7,
+  "losses": 9,
+  "form": "WWLLWWLLLLWLWWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHI",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 20,
+  "wins": 3,
+  "losses": 3,
+  "form": "LWWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "CLE",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "CLE",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 41,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLWWLWWLLWWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "CLE",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 33,
+  "wins": 3,
+  "losses": 11,
+  "form": "LLWLLLLLWLLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CLE",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 37,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWWWWWWLLLLWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "CLE",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 37,
+  "wins": 7,
+  "losses": 4,
+  "form": "LWWWLWWLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "CLE",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 31,
+  "wins": 9,
+  "losses": 7,
+  "form": "WWLWLLWLWLWLWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "CLE",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLLLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DAL",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 22,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DAL",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 27,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWWLWWWLWWLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DAL",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 15,
+  "wins": 6,
+  "losses": 8,
+  "form": "LWLWWLWLLWLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "DAL",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 34,
+  "wins": 11,
+  "losses": 4,
+  "form": "LWLWWWLWWWWWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DAL",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 26,
+  "wins": 4,
+  "losses": 7,
+  "form": "LLLWLLLWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "DAL",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 75,
+  "wins": 10,
+  "losses": 6,
+  "form": "WWWWLLLLWWLLWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DAL",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 5,
+  "wins": 3,
+  "losses": 3,
+  "form": "LWWWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "DEN",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 13,
+  "wins": 3,
+  "losses": 2,
+  "form": "LLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DEN",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 54,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWWLLWWLLWLWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DEN",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 25,
+  "wins": 9,
+  "losses": 5,
+  "form": "WWWLLLWWWWWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DEN",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWLWWWWLWWWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "DEN",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 52,
+  "wins": 5,
+  "losses": 6,
+  "form": "WWWLWLLLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "DEN",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 28,
+  "wins": 8,
+  "losses": 8,
+  "form": "LLWWLWWWLWLLLWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "DEN",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 7,
+  "wins": 3,
+  "losses": 3,
+  "form": "LWWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DET",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 9,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DET",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 24,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLLLLLLLLWLLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DET",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 16,
+  "wins": 7,
+  "losses": 7,
+  "form": "WWWLWLLLWWLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DET",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 42,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLWWLWWWLLLLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "DET",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 23,
+  "wins": 6,
+  "losses": 5,
+  "form": "WLWWWLWLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "DET",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 58,
+  "wins": 6,
+  "losses": 10,
+  "form": "LLWWLWLLLLWLLWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "DET",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 5,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "GSW",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 1,
+  "losses": 4,
+  "form": "LWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "GSW",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 48,
+  "wins": 7,
+  "losses": 8,
+  "form": "LLLWWWLLLLLWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "GSW",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 59,
+  "wins": 10,
+  "losses": 4,
+  "form": "LWWWLWWWWWWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "GSW",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 17,
+  "wins": 12,
+  "losses": 3,
+  "form": "WLWWWWWWWLWWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "GSW",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 13,
+  "wins": 4,
+  "losses": 7,
+  "form": "WLWLLWWLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "GSW",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 43,
+  "wins": 10,
+  "losses": 6,
+  "form": "WWWWLLLLWLLWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "GSW",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 5,
+  "wins": 3,
+  "losses": 3,
+  "form": "WLWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "HOU",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 28,
+  "wins": 4,
+  "losses": 1,
+  "form": "LWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "HOU",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 8,
+  "losses": 7,
+  "form": "LLWLWLWLWWWWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "HOU",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 6,
+  "wins": 9,
+  "losses": 5,
+  "form": "WLLWWWWWLWLWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "HOU",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 50,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWWWLLLWWLWWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "HOU",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 29,
+  "wins": 6,
+  "losses": 5,
+  "form": "LLLLWWLWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "HOU",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 7,
+  "wins": 10,
+  "losses": 6,
+  "form": "LLWLWLWWWWWWWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "HOU",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 10,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "IND",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "IND",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 22,
+  "wins": 7,
+  "losses": 8,
+  "form": "LWWWLWLLWWLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "IND",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 29,
+  "wins": 12,
+  "losses": 2,
+  "form": "WWWLWWLWWWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "IND",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 39,
+  "wins": 11,
+  "losses": 4,
+  "form": "WLLWWWWWWLWWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "IND",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 37,
+  "wins": 6,
+  "losses": 5,
+  "form": "LWLWLLWWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "IND",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 43,
+  "wins": 12,
+  "losses": 4,
+  "form": "WWLLWWWWWWWLLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "IND",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 23,
+  "wins": 3,
+  "losses": 3,
+  "form": "LWLWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAC",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 20,
+  "wins": 3,
+  "losses": 2,
+  "form": "WLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAC",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWLWLLLWWWLLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAC",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 16,
+  "wins": 7,
+  "losses": 7,
+  "form": "WLLWWLWLLLWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAC",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 27,
+  "wins": 5,
+  "losses": 10,
+  "form": "WLLLLWLLLWLLWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAC",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 20,
+  "wins": 3,
+  "losses": 8,
+  "form": "LWWLLLWLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAC",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 48,
+  "wins": 7,
+  "losses": 9,
+  "form": "WLLWLLLWLWWLLLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAC",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAL",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAL",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWLWWWLWLWWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAL",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 31,
+  "wins": 10,
+  "losses": 4,
+  "form": "WLWWLLWWLWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAL",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 42,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWLWWWWLWWWWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAL",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 27,
+  "wins": 7,
+  "losses": 4,
+  "form": "WLWLLWWWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAL",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 50,
+  "wins": 11,
+  "losses": 5,
+  "form": "LWWWWLWWWWLWLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAL",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 22,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MEM",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 19,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MEM",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 35,
+  "wins": 7,
+  "losses": 8,
+  "form": "LLWWWLLWWWLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MEM",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 8,
+  "wins": 9,
+  "losses": 5,
+  "form": "LWLLWWWWWLWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MEM",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 29,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWWLWWWLLWWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MEM",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 24,
+  "wins": 7,
+  "losses": 4,
+  "form": "WWWLWLLLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MEM",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 87,
+  "wins": 8,
+  "losses": 8,
+  "form": "WWLLLWWWWLLWWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "MEM",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 3,
+  "form": "WWLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIA",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 25,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIA",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLLWLLLWWWLWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIA",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 49,
+  "wins": 5,
+  "losses": 9,
+  "form": "WLLLLWWLLLLLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIA",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 39,
+  "wins": 10,
+  "losses": 5,
+  "form": "LLWWLLWWWWLWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIA",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 45,
+  "wins": 6,
+  "losses": 5,
+  "form": "LWLLWLWLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIA",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 1,
+  "wins": 8,
+  "losses": 8,
+  "form": "LLLWLWLLWWWWWWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIA",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIL",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 26,
+  "wins": 3,
+  "losses": 2,
+  "form": "LWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIL",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 36,
+  "wins": 9,
+  "losses": 6,
+  "form": "WLLWWWLWWLLLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIL",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 39,
+  "wins": 11,
+  "losses": 3,
+  "form": "WWWWWWWLWWWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIL",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 30,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWWWWLWWWWWLLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIL",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 8,
+  "wins": 7,
+  "losses": 4,
+  "form": "LWWLWLWWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIL",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 22,
+  "wins": 8,
+  "losses": 8,
+  "form": "LLLLLWWWWWLWWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIL",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 21,
+  "wins": 4,
+  "losses": 2,
+  "form": "WWWWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIN",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 8,
+  "wins": 2,
+  "losses": 3,
+  "form": "LLLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIN",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 82,
+  "wins": 6,
+  "losses": 9,
+  "form": "WLLLWLLWLWLLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIN",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 27,
+  "wins": 4,
+  "losses": 10,
+  "form": "LLWLLLLWWLWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIN",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 46,
+  "wins": 7,
+  "losses": 8,
+  "form": "LLWWLLLWLWLWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIN",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 41,
+  "wins": 3,
+  "losses": 8,
+  "form": "WWLLLWLLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIN",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 30,
+  "wins": 8,
+  "losses": 8,
+  "form": "LLLWWLLWLLWWWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIN",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 5,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "NOP",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 19,
+  "wins": 2,
+  "losses": 3,
+  "form": "WLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NOP",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 16,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWLLLLWWWLWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NOP",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 35,
+  "wins": 11,
+  "losses": 3,
+  "form": "WWWLWWLWWWWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "NOP",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 43,
+  "wins": 8,
+  "losses": 7,
+  "form": "LLLLLWWWLWLWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NOP",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 10,
+  "wins": 6,
+  "losses": 5,
+  "form": "LWWLLWWWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NOP",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 70,
+  "wins": 11,
+  "losses": 5,
+  "form": "WWWWLWLLWWWLLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NOP",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 10,
+  "wins": 3,
+  "losses": 3,
+  "form": "LLWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NYK",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 0,
+  "losses": 5,
+  "form": "LLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "NYK",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 98,
+  "wins": 11,
+  "losses": 4,
+  "form": "WWWWWLLLWLWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NYK",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 23,
+  "wins": 9,
+  "losses": 5,
+  "form": "LWWLWLWWWWLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NYK",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 34,
+  "wins": 9,
+  "losses": 6,
+  "form": "LLLWLWLWWWLWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NYK",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 7,
+  "wins": 7,
+  "losses": 4,
+  "form": "WLLWLWWWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "NYK",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 19,
+  "wins": 6,
+  "losses": 10,
+  "form": "LWWLLLWLWWLLLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "NYK",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 9,
+  "wins": 3,
+  "losses": 3,
+  "form": "WWLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "OKC",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 3,
+  "losses": 2,
+  "form": "WWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "OKC",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 45,
+  "wins": 6,
+  "losses": 9,
+  "form": "LLLWLLWWWLWLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "OKC",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 30,
+  "wins": 3,
+  "losses": 11,
+  "form": "WLLLLLWWLLLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "OKC",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 26,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLWWWLLLWLLLLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "OKC",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 32,
+  "wins": 3,
+  "losses": 8,
+  "form": "LWWLLLLWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "OKC",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 48,
+  "wins": 3,
+  "losses": 13,
+  "form": "LLLWLWLLLLLLLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "OKC",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "ORL",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 1,
+  "losses": 4,
+  "form": "WLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "ORL",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 31,
+  "wins": 5,
+  "losses": 10,
+  "form": "WWLLWLLLLLWLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "ORL",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 38,
+  "wins": 6,
+  "losses": 8,
+  "form": "LWLWLWWLLLWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "ORL",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 22,
+  "wins": 8,
+  "losses": 7,
+  "form": "LWWLLWWLWLLWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "ORL",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 27,
+  "wins": 0,
+  "losses": 11,
+  "form": "LLLLLLLLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "ORL",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 32,
+  "wins": 5,
+  "losses": 11,
+  "form": "LLWWLLWLLLLLWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "ORL",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 4,
+  "form": "WLWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHI",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 10,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHI",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 9,
+  "losses": 6,
+  "form": "LWWWWLWLLLWWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHI",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 24,
+  "wins": 10,
+  "losses": 4,
+  "form": "WLWWWWLWWWWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHI",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 70,
+  "wins": 12,
+  "losses": 3,
+  "form": "WWLWWWWWLWWWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHI",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 3,
+  "wins": 9,
+  "losses": 2,
+  "form": "WWLWWWWWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHI",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 36,
+  "wins": 9,
+  "losses": 7,
+  "form": "WWLLLLWLWWWWWWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHI",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 8,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHX",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 2,
+  "wins": 4,
+  "losses": 1,
+  "form": "WWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHX",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 22,
+  "wins": 7,
+  "losses": 8,
+  "form": "WLWWLLLLWLWLLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHX",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 19,
+  "wins": 11,
+  "losses": 3,
+  "form": "LWWWWWWWLWWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHX",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 47,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWLLWWLWLLLWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHX",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 33,
+  "wins": 9,
+  "losses": 2,
+  "form": "LWWWLWWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHX",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 34,
+  "wins": 5,
+  "losses": 11,
+  "form": "LWWLLWLLLLWLLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHX",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "POR",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "POR",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 28,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLLLLLWWWLLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "POR",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 22,
+  "wins": 4,
+  "losses": 10,
+  "form": "WLLWLLLWLLWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "POR",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 6,
+  "wins": 6,
+  "losses": 9,
+  "form": "LWLLWLLLLWWWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "POR",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 55,
+  "wins": 4,
+  "losses": 7,
+  "form": "WWWLLLLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "POR",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 12,
+  "wins": 5,
+  "losses": 11,
+  "form": "WLLLWLLWLLLLWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "POR",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 8,
+  "wins": 1,
+  "losses": 5,
+  "form": "LLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAC",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 11,
+  "wins": 2,
+  "losses": 3,
+  "form": "WLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAC",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 25,
+  "wins": 7,
+  "losses": 8,
+  "form": "WWWLLWLLLWWWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAC",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 17,
+  "wins": 7,
+  "losses": 7,
+  "form": "WLWWLLWWLWLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAC",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 51,
+  "wins": 9,
+  "losses": 6,
+  "form": "WWWWWWWWLLLLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAC",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 10,
+  "wins": 4,
+  "losses": 7,
+  "form": "LLLWLWLLLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAC",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 14,
+  "wins": 11,
+  "losses": 5,
+  "form": "LWLWWWWWWWWWLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAC",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 2,
+  "wins": 4,
+  "losses": 2,
+  "form": "LWLWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAS",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAS",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 31,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLLWLWLLLLLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAS",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 14,
+  "wins": 4,
+  "losses": 10,
+  "form": "LLWLWLLLLWWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAS",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 40,
+  "wins": 2,
+  "losses": 13,
+  "form": "LLLLLLLLLLLLLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAS",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 29,
+  "wins": 3,
+  "losses": 8,
+  "form": "LLLWLLLWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAS",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 24,
+  "wins": 3,
+  "losses": 13,
+  "form": "LLLLLLLLWWLLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAS",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 0,
+  "wins": 2,
+  "losses": 4,
+  "form": "LWLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "TOR",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 12,
+  "wins": 2,
+  "losses": 3,
+  "form": "LWWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "TOR",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 0,
+  "wins": 6,
+  "losses": 9,
+  "form": "WLLLWLWWLLLLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "TOR",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 15,
+  "wins": 8,
+  "losses": 6,
+  "form": "WWWLLWWLWLWLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "TOR",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 78,
+  "wins": 4,
+  "losses": 11,
+  "form": "LLLLWLLWLWLLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "TOR",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 0,
+  "wins": 6,
+  "losses": 5,
+  "form": "WWLLWWWWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "TOR",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 39,
+  "wins": 3,
+  "losses": 13,
+  "form": "LLLWWLWLLLLLLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "TOR",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 27,
+  "wins": 3,
+  "losses": 3,
+  "form": "LWWWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "UTA",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 13,
+  "wins": 3,
+  "losses": 2,
+  "form": "WWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "UTA",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 18,
+  "wins": 6,
+  "losses": 9,
+  "form": "WLWLLWLLWWWLLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "UTA",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 46,
+  "wins": 6,
+  "losses": 8,
+  "form": "LWWLWLLWWLWLLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "UTA",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 13,
+  "wins": 10,
+  "losses": 5,
+  "form": "WWWWWLWWLWLWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "UTA",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 20,
+  "wins": 5,
+  "losses": 6,
+  "form": "LLLWLWLWLWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "UTA",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 33,
+  "wins": 6,
+  "losses": 10,
+  "form": "LWLWWWWLLLLLLWLL"
+ },
+ {
+  "season": "2025-26",
+  "team": "UTA",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 13,
+  "wins": 6,
+  "losses": 0,
+  "form": "WWWWWW"
+ },
+ {
+  "season": "2025-26",
+  "team": "WAS",
+  "month": "2025-10-01",
+  "team_games": 5,
+  "games_lost_to_injury": 0,
+  "wins": 1,
+  "losses": 4,
+  "form": "LLLLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "WAS",
+  "month": "2025-11-01",
+  "team_games": 15,
+  "games_lost_to_injury": 41,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWLLLWWLWLWLWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "WAS",
+  "month": "2025-12-01",
+  "team_games": 14,
+  "games_lost_to_injury": 45,
+  "wins": 7,
+  "losses": 7,
+  "form": "LWWWWLLWLWLLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "WAS",
+  "month": "2026-01-01",
+  "team_games": 15,
+  "games_lost_to_injury": 59,
+  "wins": 8,
+  "losses": 7,
+  "form": "WWLWLWLWLLLWWWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "WAS",
+  "month": "2026-02-01",
+  "team_games": 11,
+  "games_lost_to_injury": 24,
+  "wins": 4,
+  "losses": 7,
+  "form": "LLWWLLLWLWL"
+ },
+ {
+  "season": "2025-26",
+  "team": "WAS",
+  "month": "2026-03-01",
+  "team_games": 16,
+  "games_lost_to_injury": 77,
+  "wins": 12,
+  "losses": 4,
+  "form": "WWWLWWLWWWWLWWLW"
+ },
+ {
+  "season": "2025-26",
+  "team": "WAS",
+  "month": "2026-04-01",
+  "team_games": 6,
+  "games_lost_to_injury": 10,
+  "wins": 2,
+  "losses": 4,
+  "form": "WWLLLL"
+ }
+]
