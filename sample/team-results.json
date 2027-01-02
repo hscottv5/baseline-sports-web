@@ -1,0 +1,1052 @@
+[
+ {
+  "season": "2021-22",
+  "team": "ATL",
+  "wins": 38,
+  "losses": 44,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2021-22",
+  "team": "BKN",
+  "wins": 32,
+  "losses": 50,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2021-22",
+  "team": "BOS",
+  "wins": 50,
+  "losses": 32,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHA",
+  "wins": 63,
+  "losses": 19,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2021-22",
+  "team": "CHI",
+  "wins": 24,
+  "losses": 58,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "CLE",
+  "wins": 25,
+  "losses": 57,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "DAL",
+  "wins": 50,
+  "losses": 32,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2021-22",
+  "team": "DEN",
+  "wins": 46,
+  "losses": 36,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2021-22",
+  "team": "DET",
+  "wins": 54,
+  "losses": 28,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2021-22",
+  "team": "GSW",
+  "wins": 28,
+  "losses": 54,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "HOU",
+  "wins": 44,
+  "losses": 38,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2021-22",
+  "team": "IND",
+  "wins": 27,
+  "losses": 55,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAC",
+  "wins": 26,
+  "losses": 56,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "LAL",
+  "wins": 55,
+  "losses": 27,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2021-22",
+  "team": "MEM",
+  "wins": 51,
+  "losses": 31,
+  "postseason": "finals"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIA",
+  "wins": 42,
+  "losses": 40,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIL",
+  "wins": 62,
+  "losses": 20,
+  "postseason": "champion"
+ },
+ {
+  "season": "2021-22",
+  "team": "MIN",
+  "wins": 27,
+  "losses": 55,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "NOP",
+  "wins": 56,
+  "losses": 26,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2021-22",
+  "team": "NYK",
+  "wins": 26,
+  "losses": 56,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "OKC",
+  "wins": 29,
+  "losses": 53,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "ORL",
+  "wins": 53,
+  "losses": 29,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHI",
+  "wins": 33,
+  "losses": 49,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2021-22",
+  "team": "PHX",
+  "wins": 35,
+  "losses": 47,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2021-22",
+  "team": "POR",
+  "wins": 62,
+  "losses": 20,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAC",
+  "wins": 59,
+  "losses": 23,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2021-22",
+  "team": "SAS",
+  "wins": 58,
+  "losses": 24,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2021-22",
+  "team": "TOR",
+  "wins": 24,
+  "losses": 58,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "UTA",
+  "wins": 23,
+  "losses": 59,
+  "postseason": "missed"
+ },
+ {
+  "season": "2021-22",
+  "team": "WAS",
+  "wins": 28,
+  "losses": 54,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2022-23",
+  "team": "ATL",
+  "wins": 33,
+  "losses": 49,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2022-23",
+  "team": "BKN",
+  "wins": 29,
+  "losses": 53,
+  "postseason": "missed"
+ },
+ {
+  "season": "2022-23",
+  "team": "BOS",
+  "wins": 24,
+  "losses": 58,
+  "postseason": "missed"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHA",
+  "wins": 33,
+  "losses": 49,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2022-23",
+  "team": "CHI",
+  "wins": 28,
+  "losses": 54,
+  "postseason": "missed"
+ },
+ {
+  "season": "2022-23",
+  "team": "CLE",
+  "wins": 33,
+  "losses": 49,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2022-23",
+  "team": "DAL",
+  "wins": 28,
+  "losses": 54,
+  "postseason": "missed"
+ },
+ {
+  "season": "2022-23",
+  "team": "DEN",
+  "wins": 44,
+  "losses": 38,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2022-23",
+  "team": "DET",
+  "wins": 62,
+  "losses": 20,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2022-23",
+  "team": "GSW",
+  "wins": 54,
+  "losses": 28,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2022-23",
+  "team": "HOU",
+  "wins": 42,
+  "losses": 40,
+  "postseason": "missed"
+ },
+ {
+  "season": "2022-23",
+  "team": "IND",
+  "wins": 32,
+  "losses": 50,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAC",
+  "wins": 59,
+  "losses": 23,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2022-23",
+  "team": "LAL",
+  "wins": 55,
+  "losses": 27,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2022-23",
+  "team": "MEM",
+  "wins": 39,
+  "losses": 43,
+  "postseason": "missed"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIA",
+  "wins": 18,
+  "losses": 64,
+  "postseason": "missed"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIL",
+  "wins": 49,
+  "losses": 33,
+  "postseason": "finals"
+ },
+ {
+  "season": "2022-23",
+  "team": "MIN",
+  "wins": 26,
+  "losses": 56,
+  "postseason": "missed"
+ },
+ {
+  "season": "2022-23",
+  "team": "NOP",
+  "wins": 62,
+  "losses": 20,
+  "postseason": "champion"
+ },
+ {
+  "season": "2022-23",
+  "team": "NYK",
+  "wins": 56,
+  "losses": 26,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2022-23",
+  "team": "OKC",
+  "wins": 51,
+  "losses": 31,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2022-23",
+  "team": "ORL",
+  "wins": 30,
+  "losses": 52,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHI",
+  "wins": 39,
+  "losses": 43,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2022-23",
+  "team": "PHX",
+  "wins": 58,
+  "losses": 24,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2022-23",
+  "team": "POR",
+  "wins": 59,
+  "losses": 23,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAC",
+  "wins": 63,
+  "losses": 19,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2022-23",
+  "team": "SAS",
+  "wins": 22,
+  "losses": 60,
+  "postseason": "missed"
+ },
+ {
+  "season": "2022-23",
+  "team": "TOR",
+  "wins": 36,
+  "losses": 46,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2022-23",
+  "team": "UTA",
+  "wins": 47,
+  "losses": 35,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2022-23",
+  "team": "WAS",
+  "wins": 19,
+  "losses": 63,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "ATL",
+  "wins": 24,
+  "losses": 58,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "BKN",
+  "wins": 62,
+  "losses": 20,
+  "postseason": "finals"
+ },
+ {
+  "season": "2023-24",
+  "team": "BOS",
+  "wins": 51,
+  "losses": 31,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHA",
+  "wins": 18,
+  "losses": 64,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "CHI",
+  "wins": 51,
+  "losses": 31,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2023-24",
+  "team": "CLE",
+  "wins": 37,
+  "losses": 45,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2023-24",
+  "team": "DAL",
+  "wins": 48,
+  "losses": 34,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2023-24",
+  "team": "DEN",
+  "wins": 52,
+  "losses": 30,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2023-24",
+  "team": "DET",
+  "wins": 56,
+  "losses": 26,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2023-24",
+  "team": "GSW",
+  "wins": 50,
+  "losses": 32,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2023-24",
+  "team": "HOU",
+  "wins": 39,
+  "losses": 43,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2023-24",
+  "team": "IND",
+  "wins": 21,
+  "losses": 61,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAC",
+  "wins": 55,
+  "losses": 27,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2023-24",
+  "team": "LAL",
+  "wins": 31,
+  "losses": 51,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "MEM",
+  "wins": 57,
+  "losses": 25,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIA",
+  "wins": 60,
+  "losses": 22,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIL",
+  "wins": 34,
+  "losses": 48,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2023-24",
+  "team": "MIN",
+  "wins": 29,
+  "losses": 53,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "NOP",
+  "wins": 31,
+  "losses": 51,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "NYK",
+  "wins": 50,
+  "losses": 32,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2023-24",
+  "team": "OKC",
+  "wins": 43,
+  "losses": 39,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2023-24",
+  "team": "ORL",
+  "wins": 37,
+  "losses": 45,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHI",
+  "wins": 28,
+  "losses": 54,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "PHX",
+  "wins": 29,
+  "losses": 53,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "POR",
+  "wins": 29,
+  "losses": 53,
+  "postseason": "missed"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAC",
+  "wins": 51,
+  "losses": 31,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2023-24",
+  "team": "SAS",
+  "wins": 48,
+  "losses": 34,
+  "postseason": "champion"
+ },
+ {
+  "season": "2023-24",
+  "team": "TOR",
+  "wins": 40,
+  "losses": 42,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2023-24",
+  "team": "UTA",
+  "wins": 38,
+  "losses": 44,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2023-24",
+  "team": "WAS",
+  "wins": 31,
+  "losses": 51,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "ATL",
+  "wins": 57,
+  "losses": 25,
+  "postseason": "finals"
+ },
+ {
+  "season": "2024-25",
+  "team": "BKN",
+  "wins": 57,
+  "losses": 25,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2024-25",
+  "team": "BOS",
+  "wins": 48,
+  "losses": 34,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHA",
+  "wins": 60,
+  "losses": 22,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2024-25",
+  "team": "CHI",
+  "wins": 41,
+  "losses": 41,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2024-25",
+  "team": "CLE",
+  "wins": 27,
+  "losses": 55,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "DAL",
+  "wins": 26,
+  "losses": 56,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "DEN",
+  "wins": 46,
+  "losses": 36,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2024-25",
+  "team": "DET",
+  "wins": 53,
+  "losses": 29,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2024-25",
+  "team": "GSW",
+  "wins": 30,
+  "losses": 52,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "HOU",
+  "wins": 32,
+  "losses": 50,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "IND",
+  "wins": 53,
+  "losses": 29,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAC",
+  "wins": 19,
+  "losses": 63,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "LAL",
+  "wins": 34,
+  "losses": 48,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2024-25",
+  "team": "MEM",
+  "wins": 32,
+  "losses": 50,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIA",
+  "wins": 26,
+  "losses": 56,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIL",
+  "wins": 19,
+  "losses": 63,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "MIN",
+  "wins": 36,
+  "losses": 46,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2024-25",
+  "team": "NOP",
+  "wins": 51,
+  "losses": 31,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2024-25",
+  "team": "NYK",
+  "wins": 18,
+  "losses": 64,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "OKC",
+  "wins": 33,
+  "losses": 49,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2024-25",
+  "team": "ORL",
+  "wins": 65,
+  "losses": 17,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHI",
+  "wins": 59,
+  "losses": 23,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2024-25",
+  "team": "PHX",
+  "wins": 55,
+  "losses": 27,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2024-25",
+  "team": "POR",
+  "wins": 41,
+  "losses": 41,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAC",
+  "wins": 34,
+  "losses": 48,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2024-25",
+  "team": "SAS",
+  "wins": 55,
+  "losses": 27,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2024-25",
+  "team": "TOR",
+  "wins": 25,
+  "losses": 57,
+  "postseason": "missed"
+ },
+ {
+  "season": "2024-25",
+  "team": "UTA",
+  "wins": 46,
+  "losses": 36,
+  "postseason": "champion"
+ },
+ {
+  "season": "2024-25",
+  "team": "WAS",
+  "wins": 52,
+  "losses": 30,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2025-26",
+  "team": "ATL",
+  "wins": 48,
+  "losses": 34,
+  "postseason": "champion"
+ },
+ {
+  "season": "2025-26",
+  "team": "BKN",
+  "wins": 45,
+  "losses": 37,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2025-26",
+  "team": "BOS",
+  "wins": 48,
+  "losses": 34,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHA",
+  "wins": 15,
+  "losses": 67,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "CHI",
+  "wins": 18,
+  "losses": 64,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "CLE",
+  "wins": 43,
+  "losses": 39,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2025-26",
+  "team": "DAL",
+  "wins": 49,
+  "losses": 33,
+  "postseason": "finals"
+ },
+ {
+  "season": "2025-26",
+  "team": "DEN",
+  "wins": 49,
+  "losses": 33,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2025-26",
+  "team": "DET",
+  "wins": 36,
+  "losses": 46,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "GSW",
+  "wins": 47,
+  "losses": 35,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2025-26",
+  "team": "HOU",
+  "wins": 50,
+  "losses": 32,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2025-26",
+  "team": "IND",
+  "wins": 53,
+  "losses": 29,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAC",
+  "wins": 32,
+  "losses": 50,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "LAL",
+  "wins": 61,
+  "losses": 21,
+  "postseason": "conference_semifinals"
+ },
+ {
+  "season": "2025-26",
+  "team": "MEM",
+  "wins": 47,
+  "losses": 35,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIA",
+  "wins": 46,
+  "losses": 36,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIL",
+  "wins": 54,
+  "losses": 28,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2025-26",
+  "team": "MIN",
+  "wins": 31,
+  "losses": 51,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "NOP",
+  "wins": 51,
+  "losses": 31,
+  "postseason": "conference_finals"
+ },
+ {
+  "season": "2025-26",
+  "team": "NYK",
+  "wins": 45,
+  "losses": 37,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2025-26",
+  "team": "OKC",
+  "wins": 27,
+  "losses": 55,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "ORL",
+  "wins": 27,
+  "losses": 55,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHI",
+  "wins": 59,
+  "losses": 23,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2025-26",
+  "team": "PHX",
+  "wins": 44,
+  "losses": 38,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2025-26",
+  "team": "POR",
+  "wins": 25,
+  "losses": 57,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAC",
+  "wins": 44,
+  "losses": 38,
+  "postseason": "first_round"
+ },
+ {
+  "season": "2025-26",
+  "team": "SAS",
+  "wins": 20,
+  "losses": 62,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "TOR",
+  "wins": 32,
+  "losses": 50,
+  "postseason": "missed"
+ },
+ {
+  "season": "2025-26",
+  "team": "UTA",
+  "wins": 42,
+  "losses": 40,
+  "postseason": "play_in"
+ },
+ {
+  "season": "2025-26",
+  "team": "WAS",
+  "wins": 42,
+  "losses": 40,
+  "postseason": "conference_semifinals"
+ }
+]

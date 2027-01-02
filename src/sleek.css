@@ -1,0 +1,362 @@
+/* The look of the site: dark grey cards, flat and mostly square. styles.css has the layout and the movement,
+   and this file comes after it, so a rule here wins. */
+
+/* --- One set of colours for the whole site ---
+   Greys for everything that is structure: a dark grey page with lighter grey cards in dark mode. Orange
+   for what is picked, for averages and for injuries that came back. Red and green for bad and good. */
+:root {
+  --ink: light-dark(#1f1f1f, #3d3d3d);
+  --surface: light-dark(#ececec, #212121);
+  --card: light-dark(#ffffff, #313131);
+  --card-lit: light-dark(#ffffff, #454545);
+  --hover: light-dark(#ececec, #3e3e3e);
+  --text: light-dark(#161616, #ffffff);
+  --muted: light-dark(#595959, #bababa);
+  --grid: light-dark(#dedede, #4b4b4b);
+  --axis: light-dark(#c4c4c4, #5e5e5e);
+  --quiet: light-dark(#c2c2c2, #707070);
+  --slate: light-dark(#484848, #c4c4c4);
+  --orange: #f47230;
+  --recurrent: var(--orange);
+  --average: light-dark(#b84a0c, #f98a50);
+  /* On white, words in the bright red and green are hard to read, so they are a darker shade there. */
+  --good: light-dark(#2c7d00, #53e000);
+  --bad: light-dark(#d02a06, #f73107);
+  --notice: light-dark(#fff1d9, #1a1a1a);
+  /* Flat: no metal, no shine and no shadows. */
+  --soft: none; --steel: none; --plate: none; --shine: none; --plate-edge: none; --steel-edge: none;
+}
+.win, .low { color: var(--good); }
+.loss, .high, .highlighted b { color: var(--bad); }
+.apart.low b { color: var(--good); }
+.apart.high b { color: var(--bad); }
+.win, .low, .loss, .high, .middle, .month em span { -webkit-text-stroke: 0; text-shadow: none; }
+:is(.month small, .rank) { border: 0; border-radius: 3px; padding: 0.1875rem 0.375rem; font-size: 0.75rem; font-weight: 700; }
+:is(.month small, .ovals .rank) { box-shadow: none; }
+
+/* --- Words --- */
+h1, h2, .name { font-stretch: 100%; letter-spacing: -0.015em; }
+h2 { font-size: 1.375rem; font-weight: 700; }
+main > .wide h1, .ball h1 { font-size: clamp(1.625rem, 3vw, 2.125rem); line-height: 1.15; }
+h3, .panel h2 { font-size: 1rem; }
+dt, .figures.ovals :is(dt, .label), thead th, .month-injuries th, .winning h2, .season-bars span, .weekdays {
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+}
+.lead { font-size: 1rem; color: var(--muted); }
+
+/* --- Controls --- */
+.picker-box, .glossary-button { min-height: 2.5rem; padding-inline: 0.875rem; border-radius: 6px; background-color: var(--card); font-size: 0.9375rem; font-weight: 600; }
+.picker ul { padding: 0.25rem; border-radius: 6px; box-shadow: 0 8px 24px rgb(0 0 0 / 0.25); color: var(--text); }
+.picker li { min-height: 2.25rem; padding-inline: 0.5rem 1rem; border-radius: 4px; font-size: 0.9375rem; }
+.picker li.active { background: var(--hover); color: var(--text); }
+.picker li::before { width: 3px; height: 1rem; border-radius: 2px; }
+.picker li[aria-selected="true"]::before { background: var(--orange); }
+.toggle { display: inline-flex; gap: 0.125rem; padding: 0.1875rem; border-radius: 6px; background: var(--hover); }
+.toggle button { min-height: 2.25rem; border: 0; border-radius: 4px; color: var(--muted); font-size: 0.9375rem; font-weight: 600; }
+.toggle button:hover { background: none; color: var(--text); }
+.toggle button[aria-pressed="true"] { background: var(--card); color: var(--text); box-shadow: 0 1px 2px rgb(0 0 0 / 0.2); }
+.glossary-terms section { border-color: var(--grid); border-radius: 8px; background: var(--card); }
+.glossary-terms dt { letter-spacing: 0; text-transform: none; }
+
+/* --- The bar on top: dark in both modes --- */
+header { color-scheme: dark; background: #2a2a2a; border-bottom: 1px solid var(--grid); color: var(--text); }
+header .wide { min-height: 3.5rem; }
+header nav { font-size: 0.9375rem; font-stretch: 88%; letter-spacing: 0.03em; text-transform: uppercase; }
+header nav a { min-height: 3.5rem; }
+header :is(.picker-box, .glossary-button) { background: none; }
+.name { font-size: 1.0625rem; }
+.made-up { padding-block: 0.3125rem; font-size: 0.8125rem; }
+
+/* --- The top of a page: a dark banner on a card, with the seams faint behind it --- */
+.ball { width: min(72rem, 100% - 2.5rem); margin: 1.5rem auto 0; border: 0; border-radius: 8px; background: var(--card); }
+.ball > svg { overflow: hidden; border-radius: 8px; background: var(--ink); color-scheme: dark; opacity: 1; stroke-opacity: 0.13; }
+.ball:has(.slide) > svg { mask-image: none; border-radius: 8px 8px 0 0; }
+.ball > .wide { width: 100%; padding: 1.5rem; }
+/* Everything in the banner is on ink. The stats below it are in the colours of the page. */
+.ball > .wide:not(.below) > :not(.figures) { color-scheme: dark; color: var(--text); }
+.ball > .below { padding: 0; }
+.crumbs { margin-bottom: 0.75rem; color: var(--muted); font-size: 0.875rem; }
+.result { margin-top: 0.375rem; font-size: 1.125rem; }
+.ball .lead { margin-top: 0.375rem; }
+
+/* The stats: one row of cells with thin lines between them, along the bottom of the banner. */
+.figures.ovals, .month-details .costs .figures { gap: 1px; padding: 0; border-radius: 0; background: var(--grid); box-shadow: none; }
+.figures.ovals > * { gap: 0.375rem; padding: 1rem 1.25rem; border-radius: 0; background: var(--card); color: var(--text); text-align: left; box-shadow: none; }
+.ball > .wide:not(.below) .figures.ovals { margin: 1.5rem -1.5rem -1.5rem; border-top: 1px solid var(--grid); border-radius: 0 0 8px 8px; overflow: hidden; }
+.ball:has(.slide) > .wide:not(.below) .figures.ovals { border-radius: 0; }
+.ball .figures.ovals > button { align-content: end; gap: 0.375rem; padding: 1rem 1.25rem; }
+.figures.ovals :is(dt, .label) { display: block; min-height: 0; padding: 0; background: none; color: var(--muted); font-size: 0.8125rem; line-height: 1.3; box-shadow: none; }
+.month-details .costs dt { color: var(--muted); }
+.ovals :is(dd, .value), .costs .figures dd { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; }
+.ovals :is(dd, .value) small { font-size: 0.9375rem; letter-spacing: 0; }
+.ovals .ranked .value { font-size: min(1.875rem, calc((100cqi - 3rem) / 3.7)); }
+.ranked { justify-content: start; align-items: center; gap: 0.5rem; }
+.ovals > button::after { left: auto; right: 1.25rem; bottom: 1.5rem; }
+.figures.ovals > button[aria-expanded="true"] { background: var(--hover); box-shadow: inset 0 -3px 0 var(--orange); }
+.figures.ovals > button:focus-visible { outline-offset: -3px; }
+@media (hover: hover) {
+  .figures.ovals > button:hover, .figures.ovals > button[aria-expanded="true"]:hover { scale: none; background: var(--hover); }
+}
+/* What a button or a month opens is on the colour of the page, so that the cards in it stand out. */
+.stat-details .slide, .stat-details .slide.open { margin-block: 0; border-radius: 0 0 8px 8px; }
+.stat-details .slide > div, .calendar-grid .slide, .calendar-grid .slide > div { background: var(--surface); box-shadow: none; }
+.ball:has(.slide.open) { box-shadow: 0 0 0 1px var(--grid); }
+.costs { display: grid; gap: 1rem; }
+.month-details .costs .figures { --average: light-dark(#b84a0c, #f98a50); width: auto; border: 1px solid var(--grid); border-radius: 6px; overflow: hidden; }
+.month-middle.cost-cards { margin: 0; }
+
+/* The winning months: seven flat blocks. */
+.winning { text-align: left; }
+.winning h2 { color: var(--muted); font-size: 0.8125rem; }
+.winning ol { padding: 0; border-radius: 4px; background: none; overflow: visible; }
+.winning button, .winning li:first-child button, .winning li:last-child button { min-height: 2.75rem; border-radius: 4px; box-shadow: none; }
+.winning b { font-size: 1rem; }
+.winning small { font-size: 0.6875rem; }
+.winning .tip { padding: 0.25rem 0.625rem; border: 0; border-radius: 4px; background: #fff; color: #111; font-size: 1rem; box-shadow: 0 4px 12px rgb(0 0 0 / 0.4); }
+
+/* --- Sections: each one is a card --- */
+main > section.wide:not(:has(.calendar)) { margin-top: 1.5rem; padding: 1.5rem; border: 1px solid var(--grid); border-radius: 8px; background: var(--card); }
+main > section.wide:has(.calendar) { padding-top: 1.5rem; }
+.panel, .player { border-radius: 6px; }
+footer { margin-top: 3rem; }
+
+/* --- Bars and tables: flat, with a thin line under each row --- */
+.bars, .season-bars, .stat-details .bars { --bar: var(--slate); }
+.bars.recurrent, .came-back .season-bars, .ball .season-bars { --bar: var(--orange); }
+.bars li > * { border-radius: 0; }
+.bars li:not(:last-child) { border-bottom: 1px solid var(--grid); }
+:is(.calendar, .stat-details) .bars i i, .bars i i { height: 0.625rem; border-radius: 0 2px 2px 0; background-image: none; box-shadow: none; }
+.placed i i { height: 0.5rem; }
+.placed .apart { border-top-color: var(--axis); }
+.season-bars i { border-radius: 2px 2px 0 0; }
+.season-bars span { letter-spacing: 0; }
+.track i { border-radius: 2px; }
+thead th { color: var(--muted); }
+.month-top, .month-injuries { padding: 0; border-color: var(--grid); border-radius: 6px; background: var(--card); overflow: hidden; }
+.month-details .month-middle h3 { padding: 0.75rem 1rem; color: var(--text); font-size: 0.9375rem; text-align: left; }
+.month-middle h3 strong { display: inline; margin-right: 0.25rem; font-size: 1.25rem; }
+.month-details .cost-cards .chart-card + h3 { margin-top: 0; border-top: 1px solid var(--grid); }
+.chart-card { margin: 0; padding: 0 0.5rem 0.5rem; border: 0; border-radius: 0; background: none; }
+.month-injuries { gap: 0; }
+.month-injuries th { padding-block: 0.5rem; border-top: 1px solid var(--grid); border-bottom: 2px solid var(--axis); background: var(--hover); backdrop-filter: none; }
+.month-injuries :is(th, td):first-child { padding-left: 1rem; }
+.month-injuries :is(th, td):last-child { padding-right: 1rem; }
+.mannequin { height: 2.25rem; }
+.month-details { justify-items: start; gap: 1rem; padding: 1.25rem; text-align: left; }
+.month-middle { gap: 1rem; margin-block: 0; }
+.month-details dl:not(.ovals) { --average: light-dark(#b84a0c, #f98a50); gap: 1px; margin: 0; padding: 0; width: 100%; border: 1px solid var(--grid); border-radius: 6px; background: var(--grid); color: var(--text); text-align: left; overflow: hidden; }
+.month-details dl:not(.ovals) > div { padding: 0.75rem 1rem; background: var(--card); }
+.month-details dt { color: var(--muted); }
+.month-details dl:not(.ovals) dd { margin-top: 0.125rem; font-size: 1.375rem; }
+.month-details .game-middle + dl { width: 100%; }
+.game-middle .month-injuries { width: 100%; }
+
+/* --- The calendar: the same boxes and days, flat and square --- */
+.calendar { border-color: var(--grid); border-radius: 8px; box-shadow: none; }
+.calendar::before { content: none; }
+.calendar-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1rem; padding: 1rem 1.25rem; border-radius: 7px 7px 0 0; color-scheme: dark; background: var(--ink); color: var(--text); }
+.calendar-head p { margin: 0; color: var(--muted); }
+.calendar-grid { border-radius: 0 0 7px 7px; background: var(--grid); }
+.calendar-grid > * { background: var(--card); }
+.month { padding: 1rem 0.75rem; background: light-dark(#fafafa, #313131); }
+.month.open { box-shadow: inset 0 3px 0 var(--orange); background: var(--card); }
+.month-button { padding: 0; border-radius: 4px; text-align: left; }
+.month strong { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.25rem; font-size: 1rem; }
+.month strong b { font-weight: 500; }
+.month em { width: 100%; margin: 0.375rem 0 0; padding: 0.5rem 0.75rem; justify-content: space-between; align-items: center; border: 0; border-radius: 4px; color-scheme: dark; background: #191919; }
+.month em span { font-size: 2rem; letter-spacing: -0.02em; }
+.month small { margin-top: 0; }
+.weekdays, .dates { padding-inline: 0; }
+.dates { padding-block: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.dates > * { border-radius: 3px; }
+.dates .off { background: light-dark(#ececec, #3c3c3c); color: light-dark(#8c8c8c, #919191); }
+.dates button { background: light-dark(#161616, #191919); box-shadow: none; font-weight: 700; }
+.dates button[aria-expanded="true"] { background: #191919; box-shadow: 0 0 0 2px var(--lit); }
+@media (hover: hover) {
+  .month:not(.open):has(.month-button:hover) { box-shadow: none; }
+  .month-button:hover em { scale: none; background: #333; }
+  .dates button:hover { background: #191919; box-shadow: 0 0 0 1px var(--lit), 0 3px 8px rgb(0 0 0 / 0.35); }
+}
+.deadline { color: var(--muted); font-size: 0.8125rem; }
+.deadline::before, .deadline::after { border-top: 1px dashed var(--orange); }
+.dates .deadline-day { outline: 1px dashed var(--orange); }
+
+/* Wins and losses as small blocks, like the months at the top. */
+.bubble { padding: 0; border: 0; border-radius: 0; background: none; }
+.form { gap: 0.5rem; }
+.form small { font-size: 0.75rem; }
+.form .games { gap: 0.1875rem; padding-block: 0; }
+.form .five { padding: 0.1875rem; border-radius: 5px; box-shadow: 0 0 0 1px var(--orange); }
+.form .games:not(.five) { padding-block: 0.1875rem; }
+:is(.form i, .game-result b) { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 3px; color: #111; font-size: 0.8125rem; font-weight: 700; }
+:is(.form i, .game-result b).win { background: var(--green); }
+:is(.form i, .game-result b).loss { background: var(--red); }
+
+@media (max-width: 52rem) { header nav { letter-spacing: 0; text-transform: none; } }
+@media (max-width: 40rem) {
+  .wide, .ball { width: calc(100% - 1.5rem); }
+  .ball > .wide, main > section.wide:not(:has(.calendar)) { padding: 1.125rem; }
+  .ball > .below { padding: 0; }
+  .ball > .wide:not(.below) .figures.ovals { margin: 1.25rem -1.125rem -1.125rem; }
+  .ball .figures.ovals > button, .costs .figures > div { padding: 0.75rem; }
+  .ovals > button::after { right: 0.75rem; bottom: 1.125rem; }
+  .month-details { padding: 0.75rem; }
+  .toggle { display: flex; flex-wrap: wrap; }
+  .toggle button { padding-inline: 0.625rem; font-size: 0.875rem; }
+}
+
+/* --- Depth: every card is a raised piece of its own, with space around it, a thin edge, a little light
+   on its top and a shadow below it. Strips of colour along the top say whose card it is. --- */
+:root {
+  --edge: light-dark(rgb(0 0 0 / 0.1), rgb(255 255 255 / 0.1));
+  --light: linear-gradient(light-dark(transparent, rgb(255 255 255 / 0.055)), transparent 7rem);
+  --raised: inset 0 1px 0 light-dark(#fff, rgb(255 255 255 / 0.07)), 0 1px 2px light-dark(rgb(0 0 0 / 0.08), #000), 0 6px 16px light-dark(rgb(0 0 0 / 0.08), rgb(0 0 0 / 0.7));
+  --one: var(--orange); --two: #c4c4c4;
+}
+/* Two colours that meet at a slant. */
+.ball, .details-head { --strip: linear-gradient(120deg, var(--one) calc(50% - 2px), transparent calc(50% - 2px) calc(50% + 2px), var(--two) calc(50% + 2px)); }
+main > section.wide:not(:has(.calendar)), .month, .blank, .calendar-head, .figures.ovals > button, .month-top, .month-injuries,
+.month-details dl:not(.ovals), .month-details .costs .figures, .details-head, .panel, .player, .glossary-terms section {
+  border: 1px solid var(--edge); border-radius: 12px; background-image: var(--light); box-shadow: var(--raised);
+}
+
+/* Headings: heavy, narrow capitals over a line, so that they stand apart from the words below. */
+h2, .month-details .month-middle h3, .month strong { font-stretch: 78%; font-weight: 800; letter-spacing: 0.005em; text-transform: uppercase; }
+main > section.wide > h2 { max-width: none; margin-bottom: 1.25rem; padding-bottom: 0.875rem; border-bottom: 1px solid var(--grid); }
+main > section.wide > h2, .calendar-head h2 { font-size: 1.5rem; }
+main > section.wide > h2::before, .calendar-head h2::before { content: ""; display: inline-block; width: 1.125rem; height: 1rem; margin-right: 0.625rem; background: linear-gradient(105deg, transparent 15%, var(--orange) 15% 45%, transparent 45% 58%, var(--text) 58% 88%, transparent 88%); }
+.month-details .month-middle h3 { font-size: 1.125rem; }
+.winning h2, .timeline h2 { font-stretch: 100%; }
+h1 { font-weight: 800; }
+
+/* The banner is one card, and the stats below it are four more. */
+.ball { background: none; }
+.ball > svg, .ball:has(.slide) > svg { border-radius: 12px; }
+.ball > .wide:not(.below) { border: 1px solid light-dark(transparent, rgb(255 255 255 / 0.1)); border-radius: 12px; padding-top: 2rem; background: linear-gradient(rgb(255 255 255 / 0.07), transparent 60%); box-shadow: var(--raised); z-index: 1; }
+.ball > .wide:not(.below)::before, .details-head::before { content: ""; position: absolute; inset: -1px -1px auto; height: 0.5rem; border-radius: 12px 12px 0 0; background: var(--strip); clip-path: inset(0 round 12px 12px 0 0); }
+.ball:has(.slide.open) { box-shadow: none; }
+.ball .figures.ovals { gap: 0.75rem; margin: 0.75rem 0 0; border-radius: 0; background: none; overflow: visible; }
+.ball .figures.ovals > button { padding-top: 1.25rem; background-color: var(--card); }
+/* The strip on a stat has the colour of its rank. */
+.ovals > button::before { content: ""; position: absolute; inset: 0 0 auto; height: 0.3125rem; background: var(--orange); }
+.ovals > button:has(.rank.high)::before { background: var(--red); }
+.ovals > button:has(.rank.low)::before { background: var(--green); }
+.figures.ovals > button[aria-expanded="true"] { background-color: var(--hover); box-shadow: inset 0 -3px 0 var(--orange), var(--raised); }
+.figures.ovals .label { color: var(--text); }
+
+/* What opens has no box of its own, so that its cards line up with the others. */
+.stat-details .slide > div, .calendar-grid .slide, .calendar-grid .slide > div { background: none; }
+.stat-details .slide, .stat-details .slide > div { border-radius: 0; }
+.month-details { gap: 0.75rem; padding: 0.75rem 0 0; }
+.calendar-grid .month-details { padding: 0 0 0.75rem; }
+.month-middle, .costs { gap: 0.75rem; }
+.month-details dl:not(.ovals), .month-details .costs .figures { background-color: var(--grid); background-image: none; }
+.details-head { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 1.5rem; width: 100%; padding: 1.375rem 1.25rem 1rem; color-scheme: dark; background-color: var(--ink); color: var(--text); }
+.details-head p { margin: 0; }
+.month-injuries th { border-top: 1px solid var(--grid); }
+
+/* The months are cards too. A gap below each one, and not in the grid, keeps shut details from adding one. */
+.calendar { border: 0; border-radius: 0; }
+.calendar-head { margin-bottom: 0.75rem; }
+.calendar-grid { gap: 0 0.75rem; border-radius: 0; background: none; overflow: visible; }
+.month, .blank { margin-bottom: 0.75rem; }
+.calendar-grid > :is(.month, .blank) { background-color: var(--card); }
+.month { padding: 1rem 0.875rem; }
+.month strong { font-size: 1.25rem; }
+.month strong b { font-stretch: 100%; }
+.month.open { box-shadow: inset 0 4px 0 var(--orange), var(--raised); }
+/* The number and the days with a game are cut into the card. */
+.month em { font-stretch: 100%; box-shadow: inset 0 2px 5px #000, 0 1px 0 light-dark(#fff, rgb(255 255 255 / 0.09)); }
+.dates button { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14); }
+.calendar-grid > .deadline { padding: 0.25rem 0 1rem; background: none; }
+
+/* The two colours of a team, by its name. */
+.striped { position: relative; padding-left: 1rem; }
+.striped::before { content: ""; position: absolute; left: 0; inset-block: 0.1875rem; width: 0.3125rem; border-radius: 2px; background: linear-gradient(170deg, var(--one) 50%, var(--two) 50%); box-shadow: 0 0 0 1px var(--edge); }
+.bars, .leaders { font-weight: 500; }
+@media (max-width: 40rem) {
+  .calendar-grid .month-details, .month-details { padding-inline: 0; }
+  .ball .figures.ovals { gap: 0.625rem; }
+  .ball > .wide:not(.below) { padding-top: 1.625rem; }
+}
+.ball .stat-details .costs .figures { gap: 1px; margin: 0; border-radius: 12px; background-color: var(--grid); overflow: hidden; }
+:is(.month small, .rank, .month-details .month-middle h3 strong) { text-transform: none; }
+/* Dark in both modes, but their shadow falls on the page. */
+.calendar-head, .details-head { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.09), 0 4px 12px rgb(0 0 0 / 0.25); }
+
+/* What the page is, large in the top right corner of the banner. On a narrow screen it comes first. */
+.report-title { order: -1; margin: 0; font-size: clamp(2rem, 11vw, 4.25rem); font-stretch: 78%; font-weight: 800; line-height: 0.95; letter-spacing: 0; text-transform: uppercase; white-space: nowrap; }
+@media (min-width: 56rem) {
+  .team-top { grid-template-rows: auto 1fr; }
+  .team-top > div:first-child { grid-area: 1 / 1 / 3 / 2; }
+  .report-title { grid-area: 1 / 2 / 2 / 3; order: 0; align-self: start; text-align: right; }
+  .team-top > .winning { grid-area: 2 / 2 / 3 / 3; align-self: end; }
+}
+.winning { justify-self: start; }
+
+/* --- Players: a small KP marks a key player and KR a key reserve, wherever the name is --- */
+.player-name { white-space: nowrap; }
+.mark { display: inline-block; margin-left: 0.25rem; padding: 0.1875rem 0.3125rem; border-radius: 3px; background: var(--text); color: var(--card); font-size: 0.6875rem; font-stretch: 88%; font-weight: 800; line-height: 1; text-decoration: none; vertical-align: 0.0625rem; }
+.kr { background: none; color: var(--text); box-shadow: inset 0 0 0 1px var(--muted); }
+.roster h3 { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1rem; margin-bottom: 0.75rem; font-size: 1.125rem; font-stretch: 78%; font-weight: 800; text-transform: uppercase; }
+.roster h3 span { color: var(--muted); font-size: 0.875rem; font-stretch: 100%; font-weight: 500; text-transform: none; }
+.key-players { display: grid; grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr)); gap: 0.75rem; margin: 0 0 1.75rem; padding: 0; list-style: none; }
+.key-players li { display: grid; gap: 0.125rem; padding: 0.875rem 1rem; border: 1px solid var(--edge); border-radius: 10px; background: var(--hover) var(--light); box-shadow: var(--raised); }
+.key-players small { color: var(--muted); font-size: 0.8125rem; font-weight: 500; }
+.key-players strong { margin-top: 0.5rem; font-size: 1.75rem; line-height: 1.1; }
+.on-phone { display: none; }
+.part { display: inline-flex; align-items: center; gap: 0.5rem; }
+.key-players .part { min-height: 2.25rem; margin-top: 0.25rem; font-size: 0.9375rem; }
+.roster table { width: 100%; border-collapse: collapse; }
+.roster :is(th, td) { padding: 0.375rem 0.75rem; text-align: left; }
+.roster thead th { padding-block: 0.5rem; border-bottom: 2px solid var(--axis); background: var(--hover); }
+.roster tbody :is(th, td) { border-bottom: 1px solid var(--grid); font-weight: 500; }
+.roster tbody th small { display: block; color: var(--muted); font-size: 0.8125rem; font-weight: 400; }
+.roster :is(th, td):last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.amount { display: grid; grid-template-columns: minmax(5rem, 1fr) 2rem; align-items: center; gap: 0.75rem; }
+.amount i i { display: block; height: 0.625rem; border-radius: 0 2px 2px 0; background: var(--slate); }
+.amount b { text-align: right; font-variant-numeric: tabular-nums; }
+@media (min-width: 56rem) { .roster th:nth-child(3) { width: 38%; } .key-players { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 40rem) {
+  .key-players { grid-template-columns: minmax(0, 1fr); gap: 0.625rem; }
+  .key-players li { grid-template-columns: 1fr auto; padding: 0.75rem; }
+  .key-players strong { grid-area: 1 / 2; margin: 0; font-size: 1.375rem; text-align: right; }
+  .key-players .part { grid-area: 2 / 2; min-height: 0; margin: 0; justify-content: end; font-size: 0.8125rem; }
+  .key-players .part svg, .roster table :is(th, td):nth-child(2), .game-middle :is(th, td):nth-child(3) { display: none; }
+  .roster :is(th, td) { padding-inline: 0.375rem; }
+  .roster .amount { grid-template-columns: 1fr; } .roster .amount > i { display: none; }
+  .roster .on-phone { display: inline; }
+  .roster :is(th, td):nth-child(3) { text-align: right; }
+  .player-name { white-space: normal; }
+}
+.month-details dl:not(.ovals) { align-items: stretch; }
+@media (max-width: 40rem) { .roster thead th { white-space: normal; vertical-align: bottom; } .roster .player-name { font-size: 0.9375rem; } }
+
+/* A player opens to every injury. */
+.part > small { padding: 0.1875rem 0.375rem; border-radius: 3px; background: var(--hover); color: var(--text); font-size: 0.75rem; font-weight: 700; line-height: 1; }
+.key-players .part > small { background: var(--card); }
+.roster tbody > tr:first-child { cursor: pointer; }
+.roster tbody th button { position: relative; padding-right: 1.25rem; font-weight: 500; }
+.roster tbody th button::after { content: ""; position: absolute; right: 0.125rem; top: 0.5rem; width: 0.375rem; height: 0.375rem; border: solid var(--muted); border-width: 0 2px 2px 0; rotate: 45deg; transition: rotate 0.5s var(--ease); }
+.roster tbody.open th button::after { rotate: -135deg; }
+.roster tbody.open > tr:first-child > * { border-bottom-color: transparent; }
+.roster tbody.open { background: light-dark(#f6f6f6, #2a2a2a); }
+.roster .fold > td { padding: 0; border-bottom: 0; text-align: left; }
+.roster .fold > td > div { display: grid; grid-template-rows: 0fr; overflow: hidden; transition: grid-template-rows 0.5s var(--ease); }
+.roster .open .fold > td > div { grid-template-rows: 1fr; }
+.roster .fold ul { min-height: 0; margin: 0; padding: 0; overflow: hidden; list-style: none; visibility: hidden; transition: visibility 0.5s; }
+.roster .open .fold ul { visibility: visible; }
+.roster .fold li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.5rem 0.75rem 0.5rem 1.5rem; border-bottom: 1px solid var(--grid); }
+.roster .fold li small { display: block; padding: 0; background: none; color: var(--muted); font-size: 0.8125rem; font-weight: 400; line-height: 1.4; }
+.roster .fold em { margin-left: 0.25rem; padding: 0.125rem 0.3125rem; border-radius: 3px; background: var(--orange); color: #111; font-size: 0.6875rem; font-style: normal; font-weight: 700; }
+.roster .fold b { flex: none; font-weight: 600; white-space: nowrap; }
+@media (hover: hover) { .roster tbody > tr:first-child:hover { background: var(--hover); } }
+@media (prefers-reduced-motion: reduce) { .roster .fold > td > div, .roster .fold ul, .roster tbody th button::after { transition: none; } }
+@media (max-width: 40rem) { .roster .fold li { padding-inline: 0.75rem 0.375rem; } .roster .fold .part svg { display: none; } }
+
+/* In a month, a player is named once beside all of their injuries. */
+.month-injuries tbody th { padding-left: 1rem; border: 0; border-bottom: 1px solid var(--grid); background: none; color: var(--text); font-size: inherit; font-weight: 500; letter-spacing: 0; text-align: left; text-transform: none; vertical-align: middle; }
+.month-injuries .more-below td { border-bottom-color: transparent; }
+.month-injuries tbody th { position: static; }
+.month-injuries tbody:has(th) td:first-child { padding-left: 0.5rem; }
+.roster .fold li { white-space: normal; }

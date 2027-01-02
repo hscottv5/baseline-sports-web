@@ -15,7 +15,10 @@ export default defineConfig({
   resolve: { alias: { totals } },
   // The dev server only serves files inside the project unless it is told otherwise.
   server: { fs: { allow: [import.meta.dirname, totals] } },
-  // Recharts is most of the site's code: about 190 kB once compressed. Warn if it grows past that.
-  build: { chunkSizeWarningLimit: 700 },
+  // Recharts and the numbers are most of the site. The numbers of every game are large, and will be loaded
+  // for one team at a time later.
+  // The colours use light-dark(), which these browsers and later ones know (May 2024). Without this it is
+  // rewritten in a way that ignores the parts of the page that are always dark.
+  build: { chunkSizeWarningLimit: 1200, cssTarget: ["chrome123", "firefox120", "safari17.5"] },
   test: { include: ["tests/unit/**/*.test.{ts,tsx}"] },
 });
